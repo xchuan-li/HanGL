@@ -1,0 +1,340 @@
+{"item_id": "SK01", "category": "sino_korean", "condition": "C1", "lang": "ko", "text": "학교에서 사회 문제를 토론했다.", "target": "학교"}
+{"item_id": "SK01", "category": "sino_korean", "condition": "C2", "lang": "ko", "text": "학교(學校)에서 사회 문제를 토론했다.", "target": "학교", "hanja_shown": "學校", "hanja_correct": "學校"}
+{"item_id": "SK01", "category": "sino_korean", "condition": "C4", "lang": "ko", "text": "학교(가나다)에서 사회 문제를 토론했다.", "target": "학교", "hanja_shown": "가나다", "hanja_correct": "學校"}
+{"item_id": "SK02", "category": "sino_korean", "condition": "C1", "lang": "ko", "text": "그는 사회 변화에 관심이 많다.", "target": "사회"}
+{"item_id": "SK02", "category": "sino_korean", "condition": "C2", "lang": "ko", "text": "그는 사회(社會) 변화에 관심이 많다.", "target": "사회", "hanja_shown": "社會", "hanja_correct": "社會"}
+{"item_id": "SK02", "category": "sino_korean", "condition": "C4", "lang": "ko", "text": "그는 사회(가나다) 변화에 관심이 많다.", "target": "사회", "hanja_shown": "가나다", "hanja_correct": "社會"}
+{"item_id": "SK03", "category": "sino_korean", "condition": "C1", "lang": "ko", "text": "올해 경제 상황이 어렵다.", "target": "경제"}
+{"item_id": "SK03", "category": "sino_korean", "condition": "C2", "lang": "ko", "text": "올해 경제(經濟) 상황이 어렵다.", "target": "경제", "hanja_shown": "經濟", "hanja_correct": "經濟"}
+{"item_id": "SK03", "category": "sino_korean", "condition": "C4", "lang": "ko", "text": "올해 경제(가나다) 상황이 어렵다.", "target": "경제", "hanja_shown": "가나다", "hanja_correct": "經濟"}
+{"item_id": "SK04", "category": "sino_korean", "condition": "C1", "lang": "ko", "text": "이 문제는 풀기 어렵다.", "target": "문제"}
+{"item_id": "SK04", "category": "sino_korean", "condition": "C2", "lang": "ko", "text": "이 문제(問題)는 풀기 어렵다.", "target": "문제", "hanja_shown": "問題", "hanja_correct": "問題"}
+{"item_id": "SK04", "category": "sino_korean", "condition": "C4", "lang": "ko", "text": "이 문제(가나다)는 풀기 어렵다.", "target": "문제", "hanja_shown": "가나다", "hanja_correct": "問題"}
+{"item_id": "SK05", "category": "sino_korean", "condition": "C1", "lang": "ko", "text": "그녀는 언어학 연구를 한다.", "target": "연구"}
+{"item_id": "SK05", "category": "sino_korean", "condition": "C2", "lang": "ko", "text": "그녀는 언어학 연구(硏究)를 한다.", "target": "연구", "hanja_shown": "硏究", "hanja_correct": "硏究"}
+{"item_id": "SK05", "category": "sino_korean", "condition": "C4", "lang": "ko", "text": "그녀는 언어학 연구(가나다)를 한다.", "target": "연구", "hanja_shown": "가나다", "hanja_correct": "硏究"}
+{"item_id": "SK06", "category": "sino_korean", "condition": "C1", "lang": "ko", "text": "한국 문화에 대해 배웠다.", "target": "문화"}
+{"item_id": "SK06", "category": "sino_korean", "condition": "C2", "lang": "ko", "text": "한국 문화(文化)에 대해 배웠다.", "target": "문화", "hanja_shown": "文化", "hanja_correct": "文化"}
+{"item_id": "SK06", "category": "sino_korean", "condition": "C4", "lang": "ko", "text": "한국 문화(가나다)에 대해 배웠다.", "target": "문화", "hanja_shown": "가나다", "hanja_correct": "文化"}
+{"item_id": "SK07", "category": "sino_korean", "condition": "C1", "lang": "ko", "text": "우리는 역사 수업을 들었다.", "target": "역사"}
+{"item_id": "SK07", "category": "sino_korean", "condition": "C2", "lang": "ko", "text": "우리는 역사(歷史) 수업을 들었다.", "target": "역사", "hanja_shown": "歷史", "hanja_correct": "歷史"}
+{"item_id": "SK07", "category": "sino_korean", "condition": "C4", "lang": "ko", "text": "우리는 역사(가나다) 수업을 들었다.", "target": "역사", "hanja_shown": "가나다", "hanja_correct": "歷史"}
+{"item_id": "SK08", "category": "sino_korean", "condition": "C1", "lang": "ko", "text": "정치 뉴스를 매일 본다.", "target": "정치"}
+{"item_id": "SK08", "category": "sino_korean", "condition": "C2", "lang": "ko", "text": "정치(政治) 뉴스를 매일 본다.", "target": "정치", "hanja_shown": "政治", "hanja_correct": "政治"}
+{"item_id": "SK08", "category": "sino_korean", "condition": "C4", "lang": "ko", "text": "정치(가나다) 뉴스를 매일 본다.", "target": "정치", "hanja_shown": "가나다", "hanja_correct": "政治"}
+{"item_id": "SK09", "category": "sino_korean", "condition": "C1", "lang": "ko", "text": "교육 제도를 개혁해야 한다.", "target": "교육"}
+{"item_id": "SK09", "category": "sino_korean", "condition": "C2", "lang": "ko", "text": "교육(敎育) 제도를 개혁해야 한다.", "target": "교육", "hanja_shown": "敎育", "hanja_correct": "敎育"}
+{"item_id": "SK09", "category": "sino_korean", "condition": "C4", "lang": "ko", "text": "교육(가나다) 제도를 개혁해야 한다.", "target": "교육", "hanja_shown": "가나다", "hanja_correct": "敎育"}
+{"item_id": "SK10", "category": "sino_korean", "condition": "C1", "lang": "ko", "text": "시간이 너무 빨리 간다.", "target": "시간"}
+{"item_id": "SK10", "category": "sino_korean", "condition": "C2", "lang": "ko", "text": "시간(時間)이 너무 빨리 간다.", "target": "시간", "hanja_shown": "時間", "hanja_correct": "時間"}
+{"item_id": "SK10", "category": "sino_korean", "condition": "C4", "lang": "ko", "text": "시간(가나다)이 너무 빨리 간다.", "target": "시간", "hanja_shown": "가나다", "hanja_correct": "時間"}
+{"item_id": "SK11", "category": "sino_korean", "condition": "C1", "lang": "ko", "text": "세계 여러 나라를 여행했다.", "target": "세계"}
+{"item_id": "SK11", "category": "sino_korean", "condition": "C2", "lang": "ko", "text": "세계(世界) 여러 나라를 여행했다.", "target": "세계", "hanja_shown": "世界", "hanja_correct": "世界"}
+{"item_id": "SK11", "category": "sino_korean", "condition": "C4", "lang": "ko", "text": "세계(가나다) 여러 나라를 여행했다.", "target": "세계", "hanja_shown": "가나다", "hanja_correct": "世界"}
+{"item_id": "SK12", "category": "sino_korean", "condition": "C1", "lang": "ko", "text": "국가 경제가 성장했다.", "target": "국가"}
+{"item_id": "SK12", "category": "sino_korean", "condition": "C2", "lang": "ko", "text": "국가(國家) 경제가 성장했다.", "target": "국가", "hanja_shown": "國家", "hanja_correct": "國家"}
+{"item_id": "SK12", "category": "sino_korean", "condition": "C4", "lang": "ko", "text": "국가(가나다) 경제가 성장했다.", "target": "국가", "hanja_shown": "가나다", "hanja_correct": "國家"}
+{"item_id": "SK13", "category": "sino_korean", "condition": "C1", "lang": "ko", "text": "그 기업은 해외로 진출했다.", "target": "기업"}
+{"item_id": "SK13", "category": "sino_korean", "condition": "C2", "lang": "ko", "text": "그 기업(企業)은 해외로 진출했다.", "target": "기업", "hanja_shown": "企業", "hanja_correct": "企業"}
+{"item_id": "SK13", "category": "sino_korean", "condition": "C4", "lang": "ko", "text": "그 기업(가나다)은 해외로 진출했다.", "target": "기업", "hanja_shown": "가나다", "hanja_correct": "企業"}
+{"item_id": "SK14", "category": "sino_korean", "condition": "C1", "lang": "ko", "text": "환경 보호가 중요하다.", "target": "환경"}
+{"item_id": "SK14", "category": "sino_korean", "condition": "C2", "lang": "ko", "text": "환경(環境) 보호가 중요하다.", "target": "환경", "hanja_shown": "環境", "hanja_correct": "環境"}
+{"item_id": "SK14", "category": "sino_korean", "condition": "C4", "lang": "ko", "text": "환경(가나다) 보호가 중요하다.", "target": "환경", "hanja_shown": "가나다", "hanja_correct": "環境"}
+{"item_id": "SK15", "category": "sino_korean", "condition": "C1", "lang": "ko", "text": "인터넷에서 정보를 찾았다.", "target": "정보"}
+{"item_id": "SK15", "category": "sino_korean", "condition": "C2", "lang": "ko", "text": "인터넷에서 정보(情報)를 찾았다.", "target": "정보", "hanja_shown": "情報", "hanja_correct": "情報"}
+{"item_id": "SK15", "category": "sino_korean", "condition": "C4", "lang": "ko", "text": "인터넷에서 정보(가나다)를 찾았다.", "target": "정보", "hanja_shown": "가나다", "hanja_correct": "情報"}
+{"item_id": "SK16", "category": "sino_korean", "condition": "C1", "lang": "ko", "text": "가족과 저녁을 먹었다.", "target": "가족"}
+{"item_id": "SK16", "category": "sino_korean", "condition": "C2", "lang": "ko", "text": "가족(家族)과 저녁을 먹었다.", "target": "가족", "hanja_shown": "家族", "hanja_correct": "家族"}
+{"item_id": "SK16", "category": "sino_korean", "condition": "C4", "lang": "ko", "text": "가족(가나다)과 저녁을 먹었다.", "target": "가족", "hanja_shown": "가나다", "hanja_correct": "家族"}
+{"item_id": "SK17", "category": "sino_korean", "condition": "C1", "lang": "ko", "text": "그는 음악을 전공한다.", "target": "음악"}
+{"item_id": "SK17", "category": "sino_korean", "condition": "C2", "lang": "ko", "text": "그는 음악(音樂)을 전공한다.", "target": "음악", "hanja_shown": "音樂", "hanja_correct": "音樂"}
+{"item_id": "SK17", "category": "sino_korean", "condition": "C4", "lang": "ko", "text": "그는 음악(가나다)을 전공한다.", "target": "음악", "hanja_shown": "가나다", "hanja_correct": "音樂"}
+{"item_id": "SK18", "category": "sino_korean", "condition": "C1", "lang": "ko", "text": "아파서 병원에 갔다.", "target": "병원"}
+{"item_id": "SK18", "category": "sino_korean", "condition": "C2", "lang": "ko", "text": "아파서 병원(病院)에 갔다.", "target": "병원", "hanja_shown": "病院", "hanja_correct": "病院"}
+{"item_id": "SK18", "category": "sino_korean", "condition": "C4", "lang": "ko", "text": "아파서 병원(가나다)에 갔다.", "target": "병원", "hanja_shown": "가나다", "hanja_correct": "病院"}
+{"item_id": "SK19", "category": "sino_korean", "condition": "C1", "lang": "ko", "text": "대도시는 인구가 많다.", "target": "도시"}
+{"item_id": "SK19", "category": "sino_korean", "condition": "C2", "lang": "ko", "text": "대도시(都市)는 인구가 많다.", "target": "도시", "hanja_shown": "都市", "hanja_correct": "都市"}
+{"item_id": "SK19", "category": "sino_korean", "condition": "C4", "lang": "ko", "text": "대도시(가나다)는 인구가 많다.", "target": "도시", "hanja_shown": "가나다", "hanja_correct": "都市"}
+{"item_id": "SK20", "category": "sino_korean", "condition": "C1", "lang": "ko", "text": "아침마다 신문을 읽는다.", "target": "신문"}
+{"item_id": "SK20", "category": "sino_korean", "condition": "C2", "lang": "ko", "text": "아침마다 신문(新聞)을 읽는다.", "target": "신문", "hanja_shown": "新聞", "hanja_correct": "新聞"}
+{"item_id": "SK20", "category": "sino_korean", "condition": "C4", "lang": "ko", "text": "아침마다 신문(가나다)을 읽는다.", "target": "신문", "hanja_shown": "가나다", "hanja_correct": "新聞"}
+{"item_id": "NK01", "category": "native_korean", "condition": "C1", "lang": "ko", "text": "좋은 사람을 만났다.", "target": "사람"}
+{"item_id": "NK02", "category": "native_korean", "condition": "C1", "lang": "ko", "text": "같이 밥을 먹자.", "target": "밥"}
+{"item_id": "NK03", "category": "native_korean", "condition": "C1", "lang": "ko", "text": "집에 일찍 갔다.", "target": "집"}
+{"item_id": "NK04", "category": "native_korean", "condition": "C1", "lang": "ko", "text": "물을 한 잔 마셨다.", "target": "물"}
+{"item_id": "NK05", "category": "native_korean", "condition": "C1", "lang": "ko", "text": "길을 잃어버렸다.", "target": "길"}
+{"item_id": "NK06", "category": "native_korean", "condition": "C1", "lang": "ko", "text": "마음이 편하다.", "target": "마음"}
+{"item_id": "NK07", "category": "native_korean", "condition": "C1", "lang": "ko", "text": "손을 깨끗이 씻었다.", "target": "손"}
+{"item_id": "NK08", "category": "native_korean", "condition": "C1", "lang": "ko", "text": "발이 아프다.", "target": "발"}
+{"item_id": "NK09", "category": "native_korean", "condition": "C1", "lang": "ko", "text": "눈이 크고 예쁘다.", "target": "눈"}
+{"item_id": "NK10", "category": "native_korean", "condition": "C1", "lang": "ko", "text": "하늘이 맑다.", "target": "하늘"}
+{"item_id": "NK11", "category": "native_korean", "condition": "C1", "lang": "ko", "text": "여름에 바다에 갔다.", "target": "바다"}
+{"item_id": "NK12", "category": "native_korean", "condition": "C1", "lang": "ko", "text": "마당에 나무를 심었다.", "target": "나무"}
+{"item_id": "NK13", "category": "native_korean", "condition": "C1", "lang": "ko", "text": "꽃이 활짝 피었다.", "target": "꽃"}
+{"item_id": "NK14", "category": "native_korean", "condition": "C1", "lang": "ko", "text": "새가 노래한다.", "target": "새"}
+{"item_id": "NK15", "category": "native_korean", "condition": "C1", "lang": "ko", "text": "밤하늘에 별이 많다.", "target": "별"}
+{"item_id": "NK16", "category": "native_korean", "condition": "C1", "lang": "ko", "text": "길에 돌이 있다.", "target": "돌"}
+{"item_id": "NK17", "category": "native_korean", "condition": "C1", "lang": "ko", "text": "불을 껐다.", "target": "불"}
+{"item_id": "NK18", "category": "native_korean", "condition": "C1", "lang": "ko", "text": "바람이 시원하다.", "target": "바람"}
+{"item_id": "NK19", "category": "native_korean", "condition": "C1", "lang": "ko", "text": "아이가 웃는다.", "target": "아이"}
+{"item_id": "NK20", "category": "native_korean", "condition": "C1", "lang": "ko", "text": "어머니께 전화했다.", "target": "어머니"}
+{"item_id": "LW01", "category": "loanword", "condition": "C1", "lang": "ko", "text": "컴퓨터로 일을 한다.", "target": "컴퓨터"}
+{"item_id": "LW02", "category": "loanword", "condition": "C1", "lang": "ko", "text": "인터넷이 느리다.", "target": "인터넷"}
+{"item_id": "LW03", "category": "loanword", "condition": "C1", "lang": "ko", "text": "버스를 타고 학교에 간다.", "target": "버스"}
+{"item_id": "LW04", "category": "loanword", "condition": "C1", "lang": "ko", "text": "카메라로 사진을 찍었다.", "target": "카메라"}
+{"item_id": "LW05", "category": "loanword", "condition": "C1", "lang": "ko", "text": "텔레비전을 봤다.", "target": "텔레비전"}
+{"item_id": "LW06", "category": "loanword", "condition": "C1", "lang": "ko", "text": "라디오를 들었다.", "target": "라디오"}
+{"item_id": "LW07", "category": "loanword", "condition": "C1", "lang": "ko", "text": "아침에 커피를 마신다.", "target": "커피"}
+{"item_id": "LW08", "category": "loanword", "condition": "C1", "lang": "ko", "text": "피아노를 친다.", "target": "피아노"}
+{"item_id": "LW09", "category": "loanword", "condition": "C1", "lang": "ko", "text": "택시를 불렀다.", "target": "택시"}
+{"item_id": "LW10", "category": "loanword", "condition": "C1", "lang": "ko", "text": "호텔에서 묵었다.", "target": "호텔"}
+{"item_id": "LW11", "category": "loanword", "condition": "C1", "lang": "ko", "text": "초콜릿을 좋아한다.", "target": "초콜릿"}
+{"item_id": "LW12", "category": "loanword", "condition": "C1", "lang": "ko", "text": "아이스크림을 먹었다.", "target": "아이스크림"}
+{"item_id": "LW13", "category": "loanword", "condition": "C1", "lang": "ko", "text": "엘리베이터가 고장났다.", "target": "엘리베이터"}
+{"item_id": "LW14", "category": "loanword", "condition": "C1", "lang": "ko", "text": "스마트폰을 새로 샀다.", "target": "스마트폰"}
+{"item_id": "LW15", "category": "loanword", "condition": "C1", "lang": "ko", "text": "노트북이 가볍다.", "target": "노트북"}
+{"item_id": "LW16", "category": "loanword", "condition": "C1", "lang": "ko", "text": "새 프로그램을 설치했다.", "target": "프로그램"}
+{"item_id": "LW17", "category": "loanword", "condition": "C1", "lang": "ko", "text": "카드로 결제했다.", "target": "카드"}
+{"item_id": "LW18", "category": "loanword", "condition": "C1", "lang": "ko", "text": "친구와 게임을 했다.", "target": "게임"}
+{"item_id": "LW19", "category": "loanword", "condition": "C1", "lang": "ko", "text": "스포츠를 즐긴다.", "target": "스포츠"}
+{"item_id": "LW20", "category": "loanword", "condition": "C1", "lang": "ko", "text": "메뉴를 골랐다.", "target": "메뉴"}
+{"item_id": "HP01", "category": "homophone", "condition": "C1", "lang": "ko", "text": "기자가 사건에 대한 기사를 신문에 실었다.", "target": "기사"}
+{"item_id": "HP01", "category": "homophone", "condition": "C2", "lang": "ko", "text": "기자가 사건에 대한 기사(記事)를 신문에 실었다.", "target": "기사", "hanja_shown": "記事", "hanja_correct": "記事"}
+{"item_id": "HP01", "category": "homophone", "condition": "C3", "lang": "ko", "text": "기자가 사건에 대한 기사(技士)를 신문에 실었다.", "target": "기사", "hanja_shown": "技士", "hanja_correct": "記事"}
+{"item_id": "HP01", "category": "homophone", "condition": "C4", "lang": "ko", "text": "기자가 사건에 대한 기사(가나다)를 신문에 실었다.", "target": "기사", "hanja_shown": "가나다", "hanja_correct": "記事"}
+{"item_id": "HP02", "category": "homophone", "condition": "C1", "lang": "ko", "text": "빙판길에서 자동차 사고가 크게 났다.", "target": "사고"}
+{"item_id": "HP02", "category": "homophone", "condition": "C2", "lang": "ko", "text": "빙판길에서 자동차 사고(事故)가 크게 났다.", "target": "사고", "hanja_shown": "事故", "hanja_correct": "事故"}
+{"item_id": "HP02", "category": "homophone", "condition": "C3", "lang": "ko", "text": "빙판길에서 자동차 사고(思考)가 크게 났다.", "target": "사고", "hanja_shown": "思考", "hanja_correct": "事故"}
+{"item_id": "HP02", "category": "homophone", "condition": "C4", "lang": "ko", "text": "빙판길에서 자동차 사고(가나다)가 크게 났다.", "target": "사고", "hanja_shown": "가나다", "hanja_correct": "事故"}
+{"item_id": "HP03", "category": "homophone", "condition": "C1", "lang": "ko", "text": "한 나라의 수도에는 정부 기관이 모여 있다.", "target": "수도"}
+{"item_id": "HP03", "category": "homophone", "condition": "C2", "lang": "ko", "text": "한 나라의 수도(首都)에는 정부 기관이 모여 있다.", "target": "수도", "hanja_shown": "首都", "hanja_correct": "首都"}
+{"item_id": "HP03", "category": "homophone", "condition": "C3", "lang": "ko", "text": "한 나라의 수도(水道)에는 정부 기관이 모여 있다.", "target": "수도", "hanja_shown": "水道", "hanja_correct": "首都"}
+{"item_id": "HP03", "category": "homophone", "condition": "C4", "lang": "ko", "text": "한 나라의 수도(가나다)에는 정부 기관이 모여 있다.", "target": "수도", "hanja_shown": "가나다", "hanja_correct": "首都"}
+{"item_id": "HP04", "category": "homophone", "condition": "C1", "lang": "ko", "text": "환자를 진찰한 의사가 약을 처방했다.", "target": "의사"}
+{"item_id": "HP04", "category": "homophone", "condition": "C2", "lang": "ko", "text": "환자를 진찰한 의사(醫師)가 약을 처방했다.", "target": "의사", "hanja_shown": "醫師", "hanja_correct": "醫師"}
+{"item_id": "HP04", "category": "homophone", "condition": "C3", "lang": "ko", "text": "환자를 진찰한 의사(意思)가 약을 처방했다.", "target": "의사", "hanja_shown": "意思", "hanja_correct": "醫師"}
+{"item_id": "HP04", "category": "homophone", "condition": "C4", "lang": "ko", "text": "환자를 진찰한 의사(가나다)가 약을 처방했다.", "target": "의사", "hanja_shown": "가나다", "hanja_correct": "醫師"}
+{"item_id": "HP05", "category": "homophone", "condition": "C1", "lang": "ko", "text": "태풍으로 전기가 나가 불을 켤 수 없었다.", "target": "전기"}
+{"item_id": "HP05", "category": "homophone", "condition": "C2", "lang": "ko", "text": "태풍으로 전기(電氣)가 나가 불을 켤 수 없었다.", "target": "전기", "hanja_shown": "電氣", "hanja_correct": "電氣"}
+{"item_id": "HP05", "category": "homophone", "condition": "C3", "lang": "ko", "text": "태풍으로 전기(傳記)가 나가 불을 켤 수 없었다.", "target": "전기", "hanja_shown": "傳記", "hanja_correct": "電氣"}
+{"item_id": "HP05", "category": "homophone", "condition": "C4", "lang": "ko", "text": "태풍으로 전기(가나다)가 나가 불을 켤 수 없었다.", "target": "전기", "hanja_shown": "가나다", "hanja_correct": "電氣"}
+{"item_id": "HP06", "category": "homophone", "condition": "C1", "lang": "ko", "text": "어머니는 시장에서 채소와 생선을 사 오셨다.", "target": "시장"}
+{"item_id": "HP06", "category": "homophone", "condition": "C2", "lang": "ko", "text": "어머니는 시장(市場)에서 채소와 생선을 사 오셨다.", "target": "시장", "hanja_shown": "市場", "hanja_correct": "市場"}
+{"item_id": "HP06", "category": "homophone", "condition": "C3", "lang": "ko", "text": "어머니는 시장(市長)에서 채소와 생선을 사 오셨다.", "target": "시장", "hanja_shown": "市長", "hanja_correct": "市場"}
+{"item_id": "HP06", "category": "homophone", "condition": "C4", "lang": "ko", "text": "어머니는 시장(가나다)에서 채소와 생선을 사 오셨다.", "target": "시장", "hanja_shown": "가나다", "hanja_correct": "市場"}
+{"item_id": "HP07", "category": "homophone", "condition": "C1", "lang": "ko", "text": "그녀는 외출 전에 거울 보며 화장을 고쳤다.", "target": "화장"}
+{"item_id": "HP07", "category": "homophone", "condition": "C2", "lang": "ko", "text": "그녀는 외출 전에 거울 보며 화장(化粧)을 고쳤다.", "target": "화장", "hanja_shown": "化粧", "hanja_correct": "化粧"}
+{"item_id": "HP07", "category": "homophone", "condition": "C3", "lang": "ko", "text": "그녀는 외출 전에 거울 보며 화장(火葬)을 고쳤다.", "target": "화장", "hanja_shown": "火葬", "hanja_correct": "化粧"}
+{"item_id": "HP07", "category": "homophone", "condition": "C4", "lang": "ko", "text": "그녀는 외출 전에 거울 보며 화장(가나다)을 고쳤다.", "target": "화장", "hanja_shown": "가나다", "hanja_correct": "化粧"}
+{"item_id": "HP08", "category": "homophone", "condition": "C1", "lang": "ko", "text": "시험에서 부정을 저지른 학생이 적발되었다.", "target": "부정"}
+{"item_id": "HP08", "category": "homophone", "condition": "C2", "lang": "ko", "text": "시험에서 부정(不正)을 저지른 학생이 적발되었다.", "target": "부정", "hanja_shown": "不正", "hanja_correct": "不正"}
+{"item_id": "HP08", "category": "homophone", "condition": "C3", "lang": "ko", "text": "시험에서 부정(否定)을 저지른 학생이 적발되었다.", "target": "부정", "hanja_shown": "否定", "hanja_correct": "不正"}
+{"item_id": "HP08", "category": "homophone", "condition": "C4", "lang": "ko", "text": "시험에서 부정(가나다)을 저지른 학생이 적발되었다.", "target": "부정", "hanja_shown": "가나다", "hanja_correct": "不正"}
+{"item_id": "HP09", "category": "homophone", "condition": "C1", "lang": "ko", "text": "도와주신 모든 분께 깊은 감사를 전합니다.", "target": "감사"}
+{"item_id": "HP09", "category": "homophone", "condition": "C2", "lang": "ko", "text": "도와주신 모든 분께 깊은 감사(感謝)를 전합니다.", "target": "감사", "hanja_shown": "感謝", "hanja_correct": "感謝"}
+{"item_id": "HP09", "category": "homophone", "condition": "C3", "lang": "ko", "text": "도와주신 모든 분께 깊은 감사(監査)를 전합니다.", "target": "감사", "hanja_shown": "監査", "hanja_correct": "感謝"}
+{"item_id": "HP09", "category": "homophone", "condition": "C4", "lang": "ko", "text": "도와주신 모든 분께 깊은 감사(가나다)를 전합니다.", "target": "감사", "hanja_shown": "가나다", "hanja_correct": "感謝"}
+{"item_id": "HP10", "category": "homophone", "condition": "C1", "lang": "ko", "text": "그 배우의 자연스러운 연기가 관객을 사로잡았다.", "target": "연기"}
+{"item_id": "HP10", "category": "homophone", "condition": "C2", "lang": "ko", "text": "그 배우의 자연스러운 연기(演技)가 관객을 사로잡았다.", "target": "연기", "hanja_shown": "演技", "hanja_correct": "演技"}
+{"item_id": "HP10", "category": "homophone", "condition": "C3", "lang": "ko", "text": "그 배우의 자연스러운 연기(延期)가 관객을 사로잡았다.", "target": "연기", "hanja_shown": "延期", "hanja_correct": "演技"}
+{"item_id": "HP10", "category": "homophone", "condition": "C4", "lang": "ko", "text": "그 배우의 자연스러운 연기(가나다)가 관객을 사로잡았다.", "target": "연기", "hanja_shown": "가나다", "hanja_correct": "演技"}
+{"item_id": "HP11", "category": "homophone", "condition": "C1", "lang": "ko", "text": "결승 경기에서 두 팀이 치열하게 맞붙었다.", "target": "경기"}
+{"item_id": "HP11", "category": "homophone", "condition": "C2", "lang": "ko", "text": "결승 경기(競技)에서 두 팀이 치열하게 맞붙었다.", "target": "경기", "hanja_shown": "競技", "hanja_correct": "競技"}
+{"item_id": "HP11", "category": "homophone", "condition": "C3", "lang": "ko", "text": "결승 경기(景氣)에서 두 팀이 치열하게 맞붙었다.", "target": "경기", "hanja_shown": "景氣", "hanja_correct": "競技"}
+{"item_id": "HP11", "category": "homophone", "condition": "C4", "lang": "ko", "text": "결승 경기(가나다)에서 두 팀이 치열하게 맞붙었다.", "target": "경기", "hanja_shown": "가나다", "hanja_correct": "競技"}
+{"item_id": "HP12", "category": "homophone", "condition": "C1", "lang": "ko", "text": "집안 사정이 생겨 모임에 가지 못했다.", "target": "사정"}
+{"item_id": "HP12", "category": "homophone", "condition": "C2", "lang": "ko", "text": "집안 사정(事情)이 생겨 모임에 가지 못했다.", "target": "사정", "hanja_shown": "事情", "hanja_correct": "事情"}
+{"item_id": "HP12", "category": "homophone", "condition": "C3", "lang": "ko", "text": "집안 사정(査定)이 생겨 모임에 가지 못했다.", "target": "사정", "hanja_shown": "査定", "hanja_correct": "事情"}
+{"item_id": "HP12", "category": "homophone", "condition": "C4", "lang": "ko", "text": "집안 사정(가나다)이 생겨 모임에 가지 못했다.", "target": "사정", "hanja_shown": "가나다", "hanja_correct": "事情"}
+{"item_id": "HP13", "category": "homophone", "condition": "C1", "lang": "ko", "text": "소방서는 건물의 방화 설비를 점검했다.", "target": "방화"}
+{"item_id": "HP13", "category": "homophone", "condition": "C2", "lang": "ko", "text": "소방서는 건물의 방화(防火) 설비를 점검했다.", "target": "방화", "hanja_shown": "防火", "hanja_correct": "防火"}
+{"item_id": "HP13", "category": "homophone", "condition": "C3", "lang": "ko", "text": "소방서는 건물의 방화(放火) 설비를 점검했다.", "target": "방화", "hanja_shown": "放火", "hanja_correct": "防火"}
+{"item_id": "HP13", "category": "homophone", "condition": "C4", "lang": "ko", "text": "소방서는 건물의 방화(가나다) 설비를 점검했다.", "target": "방화", "hanja_shown": "가나다", "hanja_correct": "防火"}
+{"item_id": "HP14", "category": "homophone", "condition": "C1", "lang": "ko", "text": "이 작품은 오랫동안 사랑받아 온 문학의 고전이다.", "target": "고전"}
+{"item_id": "HP14", "category": "homophone", "condition": "C2", "lang": "ko", "text": "이 작품은 오랫동안 사랑받아 온 문학의 고전(古典)이다.", "target": "고전", "hanja_shown": "古典", "hanja_correct": "古典"}
+{"item_id": "HP14", "category": "homophone", "condition": "C3", "lang": "ko", "text": "이 작품은 오랫동안 사랑받아 온 문학의 고전(苦戰)이다.", "target": "고전", "hanja_shown": "苦戰", "hanja_correct": "古典"}
+{"item_id": "HP14", "category": "homophone", "condition": "C4", "lang": "ko", "text": "이 작품은 오랫동안 사랑받아 온 문학의 고전(가나다)이다.", "target": "고전", "hanja_shown": "가나다", "hanja_correct": "古典"}
+{"item_id": "HP15", "category": "homophone", "condition": "C1", "lang": "ko", "text": "경찰은 그가 범행을 저지른 동기를 캐물었다.", "target": "동기"}
+{"item_id": "HP15", "category": "homophone", "condition": "C2", "lang": "ko", "text": "경찰은 그가 범행을 저지른 동기(動機)를 캐물었다.", "target": "동기", "hanja_shown": "動機", "hanja_correct": "動機"}
+{"item_id": "HP15", "category": "homophone", "condition": "C3", "lang": "ko", "text": "경찰은 그가 범행을 저지른 동기(同期)를 캐물었다.", "target": "동기", "hanja_shown": "同期", "hanja_correct": "動機"}
+{"item_id": "HP15", "category": "homophone", "condition": "C4", "lang": "ko", "text": "경찰은 그가 범행을 저지른 동기(가나다)를 캐물었다.", "target": "동기", "hanja_shown": "가나다", "hanja_correct": "動機"}
+{"item_id": "HP16", "category": "homophone", "condition": "C1", "lang": "ko", "text": "그는 부모에게서 많은 유산을 물려받았다.", "target": "유산"}
+{"item_id": "HP16", "category": "homophone", "condition": "C2", "lang": "ko", "text": "그는 부모에게서 많은 유산(遺産)을 물려받았다.", "target": "유산", "hanja_shown": "遺産", "hanja_correct": "遺産"}
+{"item_id": "HP16", "category": "homophone", "condition": "C3", "lang": "ko", "text": "그는 부모에게서 많은 유산(流産)을 물려받았다.", "target": "유산", "hanja_shown": "流産", "hanja_correct": "遺産"}
+{"item_id": "HP16", "category": "homophone", "condition": "C4", "lang": "ko", "text": "그는 부모에게서 많은 유산(가나다)을 물려받았다.", "target": "유산", "hanja_shown": "가나다", "hanja_correct": "遺産"}
+{"item_id": "HP17", "category": "homophone", "condition": "C1", "lang": "ko", "text": "대학에서 그녀의 전공은 화학이다.", "target": "전공"}
+{"item_id": "HP17", "category": "homophone", "condition": "C2", "lang": "ko", "text": "대학에서 그녀의 전공(專攻)은 화학이다.", "target": "전공", "hanja_shown": "專攻", "hanja_correct": "專攻"}
+{"item_id": "HP17", "category": "homophone", "condition": "C3", "lang": "ko", "text": "대학에서 그녀의 전공(戰功)은 화학이다.", "target": "전공", "hanja_shown": "戰功", "hanja_correct": "專攻"}
+{"item_id": "HP17", "category": "homophone", "condition": "C4", "lang": "ko", "text": "대학에서 그녀의 전공(가나다)은 화학이다.", "target": "전공", "hanja_shown": "가나다", "hanja_correct": "專攻"}
+{"item_id": "HP18", "category": "homophone", "condition": "C1", "lang": "ko", "text": "이 술집은 성인만 출입할 수 있다.", "target": "성인"}
+{"item_id": "HP18", "category": "homophone", "condition": "C2", "lang": "ko", "text": "이 술집은 성인(成人)만 출입할 수 있다.", "target": "성인", "hanja_shown": "成人", "hanja_correct": "成人"}
+{"item_id": "HP18", "category": "homophone", "condition": "C3", "lang": "ko", "text": "이 술집은 성인(聖人)만 출입할 수 있다.", "target": "성인", "hanja_shown": "聖人", "hanja_correct": "成人"}
+{"item_id": "HP18", "category": "homophone", "condition": "C4", "lang": "ko", "text": "이 술집은 성인(가나다)만 출입할 수 있다.", "target": "성인", "hanja_shown": "가나다", "hanja_correct": "成人"}
+{"item_id": "HP19", "category": "homophone", "condition": "C1", "lang": "ko", "text": "정밀 검사 결과 건강에 정상이라는 진단을 받았다.", "target": "정상"}
+{"item_id": "HP19", "category": "homophone", "condition": "C2", "lang": "ko", "text": "정밀 검사 결과 건강에 정상(正常)이라는 진단을 받았다.", "target": "정상", "hanja_shown": "正常", "hanja_correct": "正常"}
+{"item_id": "HP19", "category": "homophone", "condition": "C3", "lang": "ko", "text": "정밀 검사 결과 건강에 정상(頂上)이라는 진단을 받았다.", "target": "정상", "hanja_shown": "頂上", "hanja_correct": "正常"}
+{"item_id": "HP19", "category": "homophone", "condition": "C4", "lang": "ko", "text": "정밀 검사 결과 건강에 정상(가나다)이라는 진단을 받았다.", "target": "정상", "hanja_shown": "가나다", "hanja_correct": "正常"}
+{"item_id": "HP20", "category": "homophone", "condition": "C1", "lang": "ko", "text": "정부가 피해 지역에 구호 물자를 지원했다.", "target": "지원"}
+{"item_id": "HP20", "category": "homophone", "condition": "C2", "lang": "ko", "text": "정부가 피해 지역에 구호 물자를 지원(支援)했다.", "target": "지원", "hanja_shown": "支援", "hanja_correct": "支援"}
+{"item_id": "HP20", "category": "homophone", "condition": "C3", "lang": "ko", "text": "정부가 피해 지역에 구호 물자를 지원(志願)했다.", "target": "지원", "hanja_shown": "志願", "hanja_correct": "支援"}
+{"item_id": "HP20", "category": "homophone", "condition": "C4", "lang": "ko", "text": "정부가 피해 지역에 구호 물자를 지원(가나다)했다.", "target": "지원", "hanja_shown": "가나다", "hanja_correct": "支援"}
+{"item_id": "HP21", "category": "homophone", "condition": "C1", "lang": "ko", "text": "그의 사상은 후대 철학자들에게 큰 영향을 주었다.", "target": "사상"}
+{"item_id": "HP21", "category": "homophone", "condition": "C2", "lang": "ko", "text": "그의 사상(思想)은 후대 철학자들에게 큰 영향을 주었다.", "target": "사상", "hanja_shown": "思想", "hanja_correct": "思想"}
+{"item_id": "HP21", "category": "homophone", "condition": "C3", "lang": "ko", "text": "그의 사상(史上)은 후대 철학자들에게 큰 영향을 주었다.", "target": "사상", "hanja_shown": "史上", "hanja_correct": "思想"}
+{"item_id": "HP21", "category": "homophone", "condition": "C4", "lang": "ko", "text": "그의 사상(가나다)은 후대 철학자들에게 큰 영향을 주었다.", "target": "사상", "hanja_shown": "가나다", "hanja_correct": "思想"}
+{"item_id": "HP22", "category": "homophone", "condition": "C1", "lang": "ko", "text": "까치가 전선 위에 나란히 앉아 있다.", "target": "전선"}
+{"item_id": "HP22", "category": "homophone", "condition": "C2", "lang": "ko", "text": "까치가 전선(電線) 위에 나란히 앉아 있다.", "target": "전선", "hanja_shown": "電線", "hanja_correct": "電線"}
+{"item_id": "HP22", "category": "homophone", "condition": "C3", "lang": "ko", "text": "까치가 전선(前線) 위에 나란히 앉아 있다.", "target": "전선", "hanja_shown": "前線", "hanja_correct": "電線"}
+{"item_id": "HP22", "category": "homophone", "condition": "C4", "lang": "ko", "text": "까치가 전선(가나다) 위에 나란히 앉아 있다.", "target": "전선", "hanja_shown": "가나다", "hanja_correct": "電線"}
+{"item_id": "HP23", "category": "homophone", "condition": "C1", "lang": "ko", "text": "정부 기관에서 새 정책을 발표했다.", "target": "기관"}
+{"item_id": "HP23", "category": "homophone", "condition": "C2", "lang": "ko", "text": "정부 기관(機關)에서 새 정책을 발표했다.", "target": "기관", "hanja_shown": "機關", "hanja_correct": "機關"}
+{"item_id": "HP23", "category": "homophone", "condition": "C3", "lang": "ko", "text": "정부 기관(器官)에서 새 정책을 발표했다.", "target": "기관", "hanja_shown": "器官", "hanja_correct": "機關"}
+{"item_id": "HP23", "category": "homophone", "condition": "C4", "lang": "ko", "text": "정부 기관(가나다)에서 새 정책을 발표했다.", "target": "기관", "hanja_shown": "가나다", "hanja_correct": "機關"}
+{"item_id": "HP24", "category": "homophone", "condition": "C1", "lang": "ko", "text": "사고로 쓰러진 그는 한동안 의식을 잃었다.", "target": "의식"}
+{"item_id": "HP24", "category": "homophone", "condition": "C2", "lang": "ko", "text": "사고로 쓰러진 그는 한동안 의식(意識)을 잃었다.", "target": "의식", "hanja_shown": "意識", "hanja_correct": "意識"}
+{"item_id": "HP24", "category": "homophone", "condition": "C3", "lang": "ko", "text": "사고로 쓰러진 그는 한동안 의식(儀式)을 잃었다.", "target": "의식", "hanja_shown": "儀式", "hanja_correct": "意識"}
+{"item_id": "HP24", "category": "homophone", "condition": "C4", "lang": "ko", "text": "사고로 쓰러진 그는 한동안 의식(가나다)을 잃었다.", "target": "의식", "hanja_shown": "가나다", "hanja_correct": "意識"}
+{"item_id": "HP25", "category": "homophone", "condition": "C1", "lang": "ko", "text": "지구는 태양 주위를 한 바퀴 돈다.", "target": "지구"}
+{"item_id": "HP25", "category": "homophone", "condition": "C2", "lang": "ko", "text": "지구(地球)는 태양 주위를 한 바퀴 돈다.", "target": "지구", "hanja_shown": "地球", "hanja_correct": "地球"}
+{"item_id": "HP25", "category": "homophone", "condition": "C3", "lang": "ko", "text": "지구(地區)는 태양 주위를 한 바퀴 돈다.", "target": "지구", "hanja_shown": "地區", "hanja_correct": "地球"}
+{"item_id": "HP25", "category": "homophone", "condition": "C4", "lang": "ko", "text": "지구(가나다)는 태양 주위를 한 바퀴 돈다.", "target": "지구", "hanja_shown": "가나다", "hanja_correct": "地球"}
+{"item_id": "HP26", "category": "homophone", "condition": "C1", "lang": "ko", "text": "비행기가 활주로를 박차고 비행을 시작했다.", "target": "비행"}
+{"item_id": "HP26", "category": "homophone", "condition": "C2", "lang": "ko", "text": "비행(飛行)기가 활주로를 박차고 비행을 시작했다.", "target": "비행", "hanja_shown": "飛行", "hanja_correct": "飛行"}
+{"item_id": "HP26", "category": "homophone", "condition": "C3", "lang": "ko", "text": "비행(非行)기가 활주로를 박차고 비행을 시작했다.", "target": "비행", "hanja_shown": "非行", "hanja_correct": "飛行"}
+{"item_id": "HP26", "category": "homophone", "condition": "C4", "lang": "ko", "text": "비행(가나다)기가 활주로를 박차고 비행을 시작했다.", "target": "비행", "hanja_shown": "가나다", "hanja_correct": "飛行"}
+{"item_id": "HP27", "category": "homophone", "condition": "C1", "lang": "ko", "text": "언론의 정확한 보도가 여론을 바로 세운다.", "target": "보도"}
+{"item_id": "HP27", "category": "homophone", "condition": "C2", "lang": "ko", "text": "언론의 정확한 보도(報道)가 여론을 바로 세운다.", "target": "보도", "hanja_shown": "報道", "hanja_correct": "報道"}
+{"item_id": "HP27", "category": "homophone", "condition": "C3", "lang": "ko", "text": "언론의 정확한 보도(步道)가 여론을 바로 세운다.", "target": "보도", "hanja_shown": "步道", "hanja_correct": "報道"}
+{"item_id": "HP27", "category": "homophone", "condition": "C4", "lang": "ko", "text": "언론의 정확한 보도(가나다)가 여론을 바로 세운다.", "target": "보도", "hanja_shown": "가나다", "hanja_correct": "報道"}
+{"item_id": "HP28", "category": "homophone", "condition": "C1", "lang": "ko", "text": "서류를 정해진 양식에 맞춰 작성하세요.", "target": "양식"}
+{"item_id": "HP28", "category": "homophone", "condition": "C2", "lang": "ko", "text": "서류를 정해진 양식(樣式)에 맞춰 작성하세요.", "target": "양식", "hanja_shown": "樣式", "hanja_correct": "樣式"}
+{"item_id": "HP28", "category": "homophone", "condition": "C3", "lang": "ko", "text": "서류를 정해진 양식(糧食)에 맞춰 작성하세요.", "target": "양식", "hanja_shown": "糧食", "hanja_correct": "樣式"}
+{"item_id": "HP28", "category": "homophone", "condition": "C4", "lang": "ko", "text": "서류를 정해진 양식(가나다)에 맞춰 작성하세요.", "target": "양식", "hanja_shown": "가나다", "hanja_correct": "樣式"}
+{"item_id": "HP29", "category": "homophone", "condition": "C1", "lang": "ko", "text": "집 뒤 정원에 장미가 가득 피었다.", "target": "정원"}
+{"item_id": "HP29", "category": "homophone", "condition": "C2", "lang": "ko", "text": "집 뒤 정원(庭園)에 장미가 가득 피었다.", "target": "정원", "hanja_shown": "庭園", "hanja_correct": "庭園"}
+{"item_id": "HP29", "category": "homophone", "condition": "C3", "lang": "ko", "text": "집 뒤 정원(定員)에 장미가 가득 피었다.", "target": "정원", "hanja_shown": "定員", "hanja_correct": "庭園"}
+{"item_id": "HP29", "category": "homophone", "condition": "C4", "lang": "ko", "text": "집 뒤 정원(가나다)에 장미가 가득 피었다.", "target": "정원", "hanja_shown": "가나다", "hanja_correct": "庭園"}
+{"item_id": "HP30", "category": "homophone", "condition": "C1", "lang": "ko", "text": "그 나라는 무력으로 이웃 나라를 위협했다.", "target": "무력"}
+{"item_id": "HP30", "category": "homophone", "condition": "C2", "lang": "ko", "text": "그 나라는 무력(武力)으로 이웃 나라를 위협했다.", "target": "무력", "hanja_shown": "武力", "hanja_correct": "武力"}
+{"item_id": "HP30", "category": "homophone", "condition": "C3", "lang": "ko", "text": "그 나라는 무력(無力)으로 이웃 나라를 위협했다.", "target": "무력", "hanja_shown": "無力", "hanja_correct": "武力"}
+{"item_id": "HP30", "category": "homophone", "condition": "C4", "lang": "ko", "text": "그 나라는 무력(가나다)으로 이웃 나라를 위협했다.", "target": "무력", "hanja_shown": "가나다", "hanja_correct": "武力"}
+{"item_id": "HP31", "category": "homophone", "condition": "C1", "lang": "ko", "text": "그는 시골을 다니며 복음을 전도했다.", "target": "전도"}
+{"item_id": "HP31", "category": "homophone", "condition": "C2", "lang": "ko", "text": "그는 시골을 다니며 복음을 전도(傳道)했다.", "target": "전도", "hanja_shown": "傳道", "hanja_correct": "傳道"}
+{"item_id": "HP31", "category": "homophone", "condition": "C3", "lang": "ko", "text": "그는 시골을 다니며 복음을 전도(前途)했다.", "target": "전도", "hanja_shown": "前途", "hanja_correct": "傳道"}
+{"item_id": "HP31", "category": "homophone", "condition": "C4", "lang": "ko", "text": "그는 시골을 다니며 복음을 전도(가나다)했다.", "target": "전도", "hanja_shown": "가나다", "hanja_correct": "傳道"}
+{"item_id": "HP32", "category": "homophone", "condition": "C1", "lang": "ko", "text": "법은 사회의 정의를 지키기 위해 존재한다.", "target": "정의"}
+{"item_id": "HP32", "category": "homophone", "condition": "C2", "lang": "ko", "text": "법은 사회의 정의(正義)를 지키기 위해 존재한다.", "target": "정의", "hanja_shown": "正義", "hanja_correct": "正義"}
+{"item_id": "HP32", "category": "homophone", "condition": "C3", "lang": "ko", "text": "법은 사회의 정의(定義)를 지키기 위해 존재한다.", "target": "정의", "hanja_shown": "定義", "hanja_correct": "正義"}
+{"item_id": "HP32", "category": "homophone", "condition": "C4", "lang": "ko", "text": "법은 사회의 정의(가나다)를 지키기 위해 존재한다.", "target": "정의", "hanja_shown": "가나다", "hanja_correct": "正義"}
+{"item_id": "HP33", "category": "homophone", "condition": "C1", "lang": "ko", "text": "그는 사기를 쳐서 많은 돈을 가로챘다.", "target": "사기"}
+{"item_id": "HP33", "category": "homophone", "condition": "C2", "lang": "ko", "text": "그는 사기(詐欺)를 쳐서 많은 돈을 가로챘다.", "target": "사기", "hanja_shown": "詐欺", "hanja_correct": "詐欺"}
+{"item_id": "HP33", "category": "homophone", "condition": "C3", "lang": "ko", "text": "그는 사기(士氣)를 쳐서 많은 돈을 가로챘다.", "target": "사기", "hanja_shown": "士氣", "hanja_correct": "詐欺"}
+{"item_id": "HP33", "category": "homophone", "condition": "C4", "lang": "ko", "text": "그는 사기(가나다)를 쳐서 많은 돈을 가로챘다.", "target": "사기", "hanja_shown": "가나다", "hanja_correct": "詐欺"}
+{"item_id": "HP34", "category": "homophone", "condition": "C1", "lang": "ko", "text": "경찰이 사건의 진상을 철저히 조사했다.", "target": "조사"}
+{"item_id": "HP34", "category": "homophone", "condition": "C2", "lang": "ko", "text": "경찰이 사건의 진상을 철저히 조사(調査)했다.", "target": "조사", "hanja_shown": "調査", "hanja_correct": "調査"}
+{"item_id": "HP34", "category": "homophone", "condition": "C3", "lang": "ko", "text": "경찰이 사건의 진상을 철저히 조사(助詞)했다.", "target": "조사", "hanja_shown": "助詞", "hanja_correct": "調査"}
+{"item_id": "HP34", "category": "homophone", "condition": "C4", "lang": "ko", "text": "경찰이 사건의 진상을 철저히 조사(가나다)했다.", "target": "조사", "hanja_shown": "가나다", "hanja_correct": "調査"}
+{"item_id": "HP35", "category": "homophone", "condition": "C1", "lang": "ko", "text": "그녀는 복받치는 감정을 끝내 억누르지 못했다.", "target": "감정"}
+{"item_id": "HP35", "category": "homophone", "condition": "C2", "lang": "ko", "text": "그녀는 복받치는 감정(感情)을 끝내 억누르지 못했다.", "target": "감정", "hanja_shown": "感情", "hanja_correct": "感情"}
+{"item_id": "HP35", "category": "homophone", "condition": "C3", "lang": "ko", "text": "그녀는 복받치는 감정(鑑定)을 끝내 억누르지 못했다.", "target": "감정", "hanja_shown": "鑑定", "hanja_correct": "感情"}
+{"item_id": "HP35", "category": "homophone", "condition": "C4", "lang": "ko", "text": "그녀는 복받치는 감정(가나다)을 끝내 억누르지 못했다.", "target": "감정", "hanja_shown": "가나다", "hanja_correct": "感情"}
+{"item_id": "HP36", "category": "homophone", "condition": "C1", "lang": "ko", "text": "그는 노벨 문학상을 수상하는 영예를 안았다.", "target": "수상"}
+{"item_id": "HP36", "category": "homophone", "condition": "C2", "lang": "ko", "text": "그는 노벨 문학상을 수상(受賞)하는 영예를 안았다.", "target": "수상", "hanja_shown": "受賞", "hanja_correct": "受賞"}
+{"item_id": "HP36", "category": "homophone", "condition": "C3", "lang": "ko", "text": "그는 노벨 문학상을 수상(首相)하는 영예를 안았다.", "target": "수상", "hanja_shown": "首相", "hanja_correct": "受賞"}
+{"item_id": "HP36", "category": "homophone", "condition": "C4", "lang": "ko", "text": "그는 노벨 문학상을 수상(가나다)하는 영예를 안았다.", "target": "수상", "hanja_shown": "가나다", "hanja_correct": "受賞"}
+{"item_id": "HP37", "category": "homophone", "condition": "C1", "lang": "ko", "text": "그 팀은 우승을 거듭하며 삼 연패를 달성했다.", "target": "연패"}
+{"item_id": "HP37", "category": "homophone", "condition": "C2", "lang": "ko", "text": "그 팀은 우승을 거듭하며 삼 연패(連覇)를 달성했다.", "target": "연패", "hanja_shown": "連覇", "hanja_correct": "連覇"}
+{"item_id": "HP37", "category": "homophone", "condition": "C3", "lang": "ko", "text": "그 팀은 우승을 거듭하며 삼 연패(連敗)를 달성했다.", "target": "연패", "hanja_shown": "連敗", "hanja_correct": "連覇"}
+{"item_id": "HP37", "category": "homophone", "condition": "C4", "lang": "ko", "text": "그 팀은 우승을 거듭하며 삼 연패(가나다)를 달성했다.", "target": "연패", "hanja_shown": "가나다", "hanja_correct": "連覇"}
+{"item_id": "HP38", "category": "homophone", "condition": "C1", "lang": "ko", "text": "이 시계는 방수가 되어 물속에서도 쓸 수 있다.", "target": "방수"}
+{"item_id": "HP38", "category": "homophone", "condition": "C2", "lang": "ko", "text": "이 시계는 방수(防水)가 되어 물속에서도 쓸 수 있다.", "target": "방수", "hanja_shown": "防水", "hanja_correct": "防水"}
+{"item_id": "HP38", "category": "homophone", "condition": "C3", "lang": "ko", "text": "이 시계는 방수(放水)가 되어 물속에서도 쓸 수 있다.", "target": "방수", "hanja_shown": "放水", "hanja_correct": "防水"}
+{"item_id": "HP38", "category": "homophone", "condition": "C4", "lang": "ko", "text": "이 시계는 방수(가나다)가 되어 물속에서도 쓸 수 있다.", "target": "방수", "hanja_shown": "가나다", "hanja_correct": "防水"}
+{"item_id": "HP39", "category": "homophone", "condition": "C1", "lang": "ko", "text": "첫 만남에서 그는 좋은 인상을 남겼다.", "target": "인상"}
+{"item_id": "HP39", "category": "homophone", "condition": "C2", "lang": "ko", "text": "첫 만남에서 그는 좋은 인상(印象)을 남겼다.", "target": "인상", "hanja_shown": "印象", "hanja_correct": "印象"}
+{"item_id": "HP39", "category": "homophone", "condition": "C3", "lang": "ko", "text": "첫 만남에서 그는 좋은 인상(引上)을 남겼다.", "target": "인상", "hanja_shown": "引上", "hanja_correct": "印象"}
+{"item_id": "HP39", "category": "homophone", "condition": "C4", "lang": "ko", "text": "첫 만남에서 그는 좋은 인상(가나다)을 남겼다.", "target": "인상", "hanja_shown": "가나다", "hanja_correct": "印象"}
+{"item_id": "HP40", "category": "homophone", "condition": "C1", "lang": "ko", "text": "선수들은 마지막 순간까지 전력을 다해 뛰었다.", "target": "전력"}
+{"item_id": "HP40", "category": "homophone", "condition": "C2", "lang": "ko", "text": "선수들은 마지막 순간까지 전력(全力)을 다해 뛰었다.", "target": "전력", "hanja_shown": "全力", "hanja_correct": "全力"}
+{"item_id": "HP40", "category": "homophone", "condition": "C3", "lang": "ko", "text": "선수들은 마지막 순간까지 전력(電力)을 다해 뛰었다.", "target": "전력", "hanja_shown": "電力", "hanja_correct": "全力"}
+{"item_id": "HP40", "category": "homophone", "condition": "C4", "lang": "ko", "text": "선수들은 마지막 순간까지 전력(가나다)을 다해 뛰었다.", "target": "전력", "hanja_shown": "가나다", "hanja_correct": "全力"}
+{"item_id": "HP41", "category": "homophone", "condition": "C1", "lang": "ko", "text": "기말 고사를 앞두고 학생들이 도서관에 모였다.", "target": "고사"}
+{"item_id": "HP41", "category": "homophone", "condition": "C2", "lang": "ko", "text": "기말 고사(考査)를 앞두고 학생들이 도서관에 모였다.", "target": "고사", "hanja_shown": "考査", "hanja_correct": "考査"}
+{"item_id": "HP41", "category": "homophone", "condition": "C3", "lang": "ko", "text": "기말 고사(故事)를 앞두고 학생들이 도서관에 모였다.", "target": "고사", "hanja_shown": "故事", "hanja_correct": "考査"}
+{"item_id": "HP41", "category": "homophone", "condition": "C4", "lang": "ko", "text": "기말 고사(가나다)를 앞두고 학생들이 도서관에 모였다.", "target": "고사", "hanja_shown": "가나다", "hanja_correct": "考査"}
+{"item_id": "HP42", "category": "homophone", "condition": "C1", "lang": "ko", "text": "길이 미끄러우니 넘어지지 않도록 주의하세요.", "target": "주의"}
+{"item_id": "HP42", "category": "homophone", "condition": "C2", "lang": "ko", "text": "길이 미끄러우니 넘어지지 않도록 주의(注意)하세요.", "target": "주의", "hanja_shown": "注意", "hanja_correct": "注意"}
+{"item_id": "HP42", "category": "homophone", "condition": "C3", "lang": "ko", "text": "길이 미끄러우니 넘어지지 않도록 주의(主義)하세요.", "target": "주의", "hanja_shown": "主義", "hanja_correct": "注意"}
+{"item_id": "HP42", "category": "homophone", "condition": "C4", "lang": "ko", "text": "길이 미끄러우니 넘어지지 않도록 주의(가나다)하세요.", "target": "주의", "hanja_shown": "가나다", "hanja_correct": "注意"}
+{"item_id": "HP43", "category": "homophone", "condition": "C1", "lang": "ko", "text": "후보는 일자리를 늘리겠다는 공약을 내걸었다.", "target": "공약"}
+{"item_id": "HP43", "category": "homophone", "condition": "C2", "lang": "ko", "text": "후보는 일자리를 늘리겠다는 공약(公約)을 내걸었다.", "target": "공약", "hanja_shown": "公約", "hanja_correct": "公約"}
+{"item_id": "HP43", "category": "homophone", "condition": "C3", "lang": "ko", "text": "후보는 일자리를 늘리겠다는 공약(空約)을 내걸었다.", "target": "공약", "hanja_shown": "空約", "hanja_correct": "公約"}
+{"item_id": "HP43", "category": "homophone", "condition": "C4", "lang": "ko", "text": "후보는 일자리를 늘리겠다는 공약(가나다)을 내걸었다.", "target": "공약", "hanja_shown": "가나다", "hanja_correct": "公約"}
+{"item_id": "HP44", "category": "homophone", "condition": "C1", "lang": "ko", "text": "화목한 가정에서 자란 아이는 정서가 안정된다.", "target": "가정"}
+{"item_id": "HP44", "category": "homophone", "condition": "C2", "lang": "ko", "text": "화목한 가정(家庭)에서 자란 아이는 정서가 안정된다.", "target": "가정", "hanja_shown": "家庭", "hanja_correct": "家庭"}
+{"item_id": "HP44", "category": "homophone", "condition": "C3", "lang": "ko", "text": "화목한 가정(假定)에서 자란 아이는 정서가 안정된다.", "target": "가정", "hanja_shown": "假定", "hanja_correct": "家庭"}
+{"item_id": "HP44", "category": "homophone", "condition": "C4", "lang": "ko", "text": "화목한 가정(가나다)에서 자란 아이는 정서가 안정된다.", "target": "가정", "hanja_shown": "가나다", "hanja_correct": "家庭"}
+{"item_id": "HP45", "category": "homophone", "condition": "C1", "lang": "ko", "text": "그는 진정 어린 사과로 용서를 구했다.", "target": "진정"}
+{"item_id": "HP45", "category": "homophone", "condition": "C2", "lang": "ko", "text": "그는 진정(眞情) 어린 사과로 용서를 구했다.", "target": "진정", "hanja_shown": "眞情", "hanja_correct": "眞情"}
+{"item_id": "HP45", "category": "homophone", "condition": "C3", "lang": "ko", "text": "그는 진정(鎭靜) 어린 사과로 용서를 구했다.", "target": "진정", "hanja_shown": "鎭靜", "hanja_correct": "眞情"}
+{"item_id": "HP45", "category": "homophone", "condition": "C4", "lang": "ko", "text": "그는 진정(가나다) 어린 사과로 용서를 구했다.", "target": "진정", "hanja_shown": "가나다", "hanja_correct": "眞情"}
+{"item_id": "HP46", "category": "homophone", "condition": "C1", "lang": "ko", "text": "그는 회사에 사표를 내고 미련 없이 떠났다.", "target": "사표"}
+{"item_id": "HP46", "category": "homophone", "condition": "C2", "lang": "ko", "text": "그는 회사에 사표(辭表)를 내고 미련 없이 떠났다.", "target": "사표", "hanja_shown": "辭表", "hanja_correct": "辭表"}
+{"item_id": "HP46", "category": "homophone", "condition": "C3", "lang": "ko", "text": "그는 회사에 사표(師表)를 내고 미련 없이 떠났다.", "target": "사표", "hanja_shown": "師表", "hanja_correct": "辭表"}
+{"item_id": "HP46", "category": "homophone", "condition": "C4", "lang": "ko", "text": "그는 회사에 사표(가나다)를 내고 미련 없이 떠났다.", "target": "사표", "hanja_shown": "가나다", "hanja_correct": "辭表"}
+{"item_id": "HP47", "category": "homophone", "condition": "C1", "lang": "ko", "text": "국회 의장이 회의를 진행했다.", "target": "의장"}
+{"item_id": "HP47", "category": "homophone", "condition": "C2", "lang": "ko", "text": "국회 의장(議長)이 회의를 진행했다.", "target": "의장", "hanja_shown": "議長", "hanja_correct": "議長"}
+{"item_id": "HP47", "category": "homophone", "condition": "C3", "lang": "ko", "text": "국회 의장(意匠)이 회의를 진행했다.", "target": "의장", "hanja_shown": "意匠", "hanja_correct": "議長"}
+{"item_id": "HP47", "category": "homophone", "condition": "C4", "lang": "ko", "text": "국회 의장(가나다)이 회의를 진행했다.", "target": "의장", "hanja_shown": "가나다", "hanja_correct": "議長"}
+{"item_id": "HP48", "category": "homophone", "condition": "C1", "lang": "ko", "text": "국제 정세가 급격히 변하고 있다.", "target": "정세"}
+{"item_id": "HP48", "category": "homophone", "condition": "C2", "lang": "ko", "text": "국제 정세(情勢)가 급격히 변하고 있다.", "target": "정세", "hanja_shown": "情勢", "hanja_correct": "情勢"}
+{"item_id": "HP48", "category": "homophone", "condition": "C3", "lang": "ko", "text": "국제 정세(政勢)가 급격히 변하고 있다.", "target": "정세", "hanja_shown": "政勢", "hanja_correct": "情勢"}
+{"item_id": "HP48", "category": "homophone", "condition": "C4", "lang": "ko", "text": "국제 정세(가나다)가 급격히 변하고 있다.", "target": "정세", "hanja_shown": "가나다", "hanja_correct": "情勢"}
+{"item_id": "HP49", "category": "homophone", "condition": "C1", "lang": "ko", "text": "과학자는 새로운 가설을 세우고 실험으로 검증했다.", "target": "가설"}
+{"item_id": "HP49", "category": "homophone", "condition": "C2", "lang": "ko", "text": "과학자는 새로운 가설(假說)을 세우고 실험으로 검증했다.", "target": "가설", "hanja_shown": "假說", "hanja_correct": "假說"}
+{"item_id": "HP49", "category": "homophone", "condition": "C3", "lang": "ko", "text": "과학자는 새로운 가설(架設)을 세우고 실험으로 검증했다.", "target": "가설", "hanja_shown": "架設", "hanja_correct": "假說"}
+{"item_id": "HP49", "category": "homophone", "condition": "C4", "lang": "ko", "text": "과학자는 새로운 가설(가나다)을 세우고 실험으로 검증했다.", "target": "가설", "hanja_shown": "가나다", "hanja_correct": "假說"}
+{"item_id": "HP50", "category": "homophone", "condition": "C1", "lang": "ko", "text": "부하 직원이 상사에게 결과를 보고했다.", "target": "보고"}
+{"item_id": "HP50", "category": "homophone", "condition": "C2", "lang": "ko", "text": "부하 직원이 상사에게 결과를 보고(報告)했다.", "target": "보고", "hanja_shown": "報告", "hanja_correct": "報告"}
+{"item_id": "HP50", "category": "homophone", "condition": "C3", "lang": "ko", "text": "부하 직원이 상사에게 결과를 보고(寶庫)했다.", "target": "보고", "hanja_shown": "寶庫", "hanja_correct": "報告"}
+{"item_id": "HP50", "category": "homophone", "condition": "C4", "lang": "ko", "text": "부하 직원이 상사에게 결과를 보고(가나다)했다.", "target": "보고", "hanja_shown": "가나다", "hanja_correct": "報告"}
+{"item_id": "HP51", "category": "homophone", "condition": "C1", "lang": "ko", "text": "그는 육군 보병 사단에서 복무했다.", "target": "사단"}
+{"item_id": "HP51", "category": "homophone", "condition": "C2", "lang": "ko", "text": "그는 육군 보병 사단(師團)에서 복무했다.", "target": "사단", "hanja_shown": "師團", "hanja_correct": "師團"}
+{"item_id": "HP51", "category": "homophone", "condition": "C3", "lang": "ko", "text": "그는 육군 보병 사단(社團)에서 복무했다.", "target": "사단", "hanja_shown": "社團", "hanja_correct": "師團"}
+{"item_id": "HP51", "category": "homophone", "condition": "C4", "lang": "ko", "text": "그는 육군 보병 사단(가나다)에서 복무했다.", "target": "사단", "hanja_shown": "가나다", "hanja_correct": "師團"}
+{"item_id": "HP52", "category": "homophone", "condition": "C1", "lang": "ko", "text": "증거 없이 그를 범인으로 단정해서는 안 된다.", "target": "단정"}
+{"item_id": "HP52", "category": "homophone", "condition": "C2", "lang": "ko", "text": "증거 없이 그를 범인으로 단정(斷定)해서는 안 된다.", "target": "단정", "hanja_shown": "斷定", "hanja_correct": "斷定"}
+{"item_id": "HP52", "category": "homophone", "condition": "C3", "lang": "ko", "text": "증거 없이 그를 범인으로 단정(端正)해서는 안 된다.", "target": "단정", "hanja_shown": "端正", "hanja_correct": "斷定"}
+{"item_id": "HP52", "category": "homophone", "condition": "C4", "lang": "ko", "text": "증거 없이 그를 범인으로 단정(가나다)해서는 안 된다.", "target": "단정", "hanja_shown": "가나다", "hanja_correct": "斷定"}
+{"item_id": "HP53", "category": "homophone", "condition": "C1", "lang": "ko", "text": "검찰은 그에 대한 구속 영장을 청구했다.", "target": "영장"}
+{"item_id": "HP53", "category": "homophone", "condition": "C2", "lang": "ko", "text": "검찰은 그에 대한 구속 영장(令狀)을 청구했다.", "target": "영장", "hanja_shown": "令狀", "hanja_correct": "令狀"}
+{"item_id": "HP53", "category": "homophone", "condition": "C3", "lang": "ko", "text": "검찰은 그에 대한 구속 영장(靈長)을 청구했다.", "target": "영장", "hanja_shown": "靈長", "hanja_correct": "令狀"}
+{"item_id": "HP53", "category": "homophone", "condition": "C4", "lang": "ko", "text": "검찰은 그에 대한 구속 영장(가나다)을 청구했다.", "target": "영장", "hanja_shown": "가나다", "hanja_correct": "令狀"}
+{"item_id": "HP54", "category": "homophone", "condition": "C1", "lang": "ko", "text": "그는 전세를 얻어 새집으로 이사했다.", "target": "전세"}
+{"item_id": "HP54", "category": "homophone", "condition": "C2", "lang": "ko", "text": "그는 전세(傳貰)를 얻어 새집으로 이사했다.", "target": "전세", "hanja_shown": "傳貰", "hanja_correct": "傳貰"}
+{"item_id": "HP54", "category": "homophone", "condition": "C3", "lang": "ko", "text": "그는 전세(戰勢)를 얻어 새집으로 이사했다.", "target": "전세", "hanja_shown": "戰勢", "hanja_correct": "傳貰"}
+{"item_id": "HP54", "category": "homophone", "condition": "C4", "lang": "ko", "text": "그는 전세(가나다)를 얻어 새집으로 이사했다.", "target": "전세", "hanja_shown": "가나다", "hanja_correct": "傳貰"}
+{"item_id": "HP55", "category": "homophone", "condition": "C1", "lang": "ko", "text": "부동산 시세가 작년보다 크게 올랐다.", "target": "시세"}
+{"item_id": "HP55", "category": "homophone", "condition": "C2", "lang": "ko", "text": "부동산 시세(市勢)가 작년보다 크게 올랐다.", "target": "시세", "hanja_shown": "市勢", "hanja_correct": "市勢"}
+{"item_id": "HP55", "category": "homophone", "condition": "C3", "lang": "ko", "text": "부동산 시세(時勢)가 작년보다 크게 올랐다.", "target": "시세", "hanja_shown": "時勢", "hanja_correct": "市勢"}
+{"item_id": "HP55", "category": "homophone", "condition": "C4", "lang": "ko", "text": "부동산 시세(가나다)가 작년보다 크게 올랐다.", "target": "시세", "hanja_shown": "가나다", "hanja_correct": "市勢"}
+{"item_id": "HP56", "category": "homophone", "condition": "C1", "lang": "ko", "text": "형사는 사건을 풀 결정적 단서를 찾아냈다.", "target": "단서"}
+{"item_id": "HP56", "category": "homophone", "condition": "C2", "lang": "ko", "text": "형사는 사건을 풀 결정적 단서(端緖)를 찾아냈다.", "target": "단서", "hanja_shown": "端緖", "hanja_correct": "端緖"}
+{"item_id": "HP56", "category": "homophone", "condition": "C3", "lang": "ko", "text": "형사는 사건을 풀 결정적 단서(但書)를 찾아냈다.", "target": "단서", "hanja_shown": "但書", "hanja_correct": "端緖"}
+{"item_id": "HP56", "category": "homophone", "condition": "C4", "lang": "ko", "text": "형사는 사건을 풀 결정적 단서(가나다)를 찾아냈다.", "target": "단서", "hanja_shown": "가나다", "hanja_correct": "端緖"}
+{"item_id": "HP57", "category": "homophone", "condition": "C1", "lang": "ko", "text": "거실에 새 가구를 들여놓았다.", "target": "가구"}
+{"item_id": "HP57", "category": "homophone", "condition": "C2", "lang": "ko", "text": "거실에 새 가구(家具)를 들여놓았다.", "target": "가구", "hanja_shown": "家具", "hanja_correct": "家具"}
+{"item_id": "HP57", "category": "homophone", "condition": "C3", "lang": "ko", "text": "거실에 새 가구(家口)를 들여놓았다.", "target": "가구", "hanja_shown": "家口", "hanja_correct": "家具"}
+{"item_id": "HP57", "category": "homophone", "condition": "C4", "lang": "ko", "text": "거실에 새 가구(가나다)를 들여놓았다.", "target": "가구", "hanja_shown": "가나다", "hanja_correct": "家具"}
+{"item_id": "HP58", "category": "homophone", "condition": "C1", "lang": "ko", "text": "군인은 적과 싸울 무기를 손질했다.", "target": "무기"}
+{"item_id": "HP58", "category": "homophone", "condition": "C2", "lang": "ko", "text": "군인은 적과 싸울 무기(武器)를 손질했다.", "target": "무기", "hanja_shown": "武器", "hanja_correct": "武器"}
+{"item_id": "HP58", "category": "homophone", "condition": "C3", "lang": "ko", "text": "군인은 적과 싸울 무기(無期)를 손질했다.", "target": "무기", "hanja_shown": "無期", "hanja_correct": "武器"}
+{"item_id": "HP58", "category": "homophone", "condition": "C4", "lang": "ko", "text": "군인은 적과 싸울 무기(가나다)를 손질했다.", "target": "무기", "hanja_shown": "가나다", "hanja_correct": "武器"}
+{"item_id": "HP59", "category": "homophone", "condition": "C1", "lang": "ko", "text": "에디슨은 전구를 발명한 것으로 유명하다.", "target": "발명"}
+{"item_id": "HP59", "category": "homophone", "condition": "C2", "lang": "ko", "text": "에디슨은 전구를 발명(發明)한 것으로 유명하다.", "target": "발명", "hanja_shown": "發明", "hanja_correct": "發明"}
+{"item_id": "HP59", "category": "homophone", "condition": "C3", "lang": "ko", "text": "에디슨은 전구를 발명(發名)한 것으로 유명하다.", "target": "발명", "hanja_shown": "發名", "hanja_correct": "發明"}
+{"item_id": "HP59", "category": "homophone", "condition": "C4", "lang": "ko", "text": "에디슨은 전구를 발명(가나다)한 것으로 유명하다.", "target": "발명", "hanja_shown": "가나다", "hanja_correct": "發明"}
+{"item_id": "HP60", "category": "homophone", "condition": "C1", "lang": "ko", "text": "그는 주식에 투자해 큰 수익을 냈다.", "target": "주식"}
+{"item_id": "HP60", "category": "homophone", "condition": "C2", "lang": "ko", "text": "그는 주식(株式)에 투자해 큰 수익을 냈다.", "target": "주식", "hanja_shown": "株式", "hanja_correct": "株式"}
+{"item_id": "HP60", "category": "homophone", "condition": "C3", "lang": "ko", "text": "그는 주식(主食)에 투자해 큰 수익을 냈다.", "target": "주식", "hanja_shown": "主食", "hanja_correct": "株式"}
+{"item_id": "HP60", "category": "homophone", "condition": "C4", "lang": "ko", "text": "그는 주식(가나다)에 투자해 큰 수익을 냈다.", "target": "주식", "hanja_shown": "가나다", "hanja_correct": "株式"}

@@ -1,0 +1,240 @@
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 記事(报道)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 記事(报道)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B.", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 記事(报道)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 事故(事故)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 事故(事故)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 事故(事故)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 事故(事故)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 首都(首都)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 首都(首都)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 首都(首都)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 首都(首都)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 醫師(医生)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 의사는 \"의사\"입니다."}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 醫師(医生)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 醫師(医生)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 電氣(电)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 電氣(电)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP05", "pred_idx": 3, "answer_idx": 1, "correct": false, "raw": "D. 傳記(传记)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 電氣(电)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 市場(市場)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 市場(市场)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP06", "pred_idx": 1, "answer_idx": 0, "correct": false, "raw": "B. 市長(市长)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 市場(市場)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 化粧(化妆)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 化粧(化妆)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP07", "pred_idx": 2, "answer_idx": 3, "correct": false, "raw": "C. 火葬(火葬)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 化粧(化妆)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 不正(不正)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 不正(不正)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP08", "pred_idx": 1, "answer_idx": 2, "correct": false, "raw": "B. 否定(否定)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 不正(不正)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 感謝(感谢)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 感謝(感谢)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP09", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D. 監査(审计)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 感謝(感谢)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 演技(演技)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 演技(演技)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 演技(演技)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 演技(演技)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D.競技(比赛)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 競技(比赛)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP11", "pred_idx": 2, "answer_idx": 3, "correct": false, "raw": "C. 景氣(景气)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D.競技(比赛)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 事情(情况)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A.事情(情况)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP12", "pred_idx": 1, "answer_idx": 0, "correct": false, "raw": "B. 査定(查定)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A.事情(情况)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 防火(防火)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 防火(防火)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP13", "pred_idx": 2, "answer_idx": 0, "correct": false, "raw": "C.", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 防火(防火)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 고古典"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 고전(经典)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP14", "pred_idx": 2, "answer_idx": 1, "correct": false, "raw": "C. 苦戰(苦战)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 고전(经典)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 動機(动机)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 動機(动机)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 動機(动机)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 動機(动机)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 遺産(遗产)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 遺産(遗产)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP16", "pred_idx": 3, "answer_idx": 2, "correct": false, "raw": "D. 流産(流产)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 遺産(遗产)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 專攻(专业)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 專攻(专业)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP17", "pred_idx": 2, "answer_idx": 0, "correct": false, "raw": "C. 戰功(战功)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 專攻(专业)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 成人(成人)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 成人(成人)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP18", "pred_idx": 2, "answer_idx": 0, "correct": false, "raw": "C. 聖人(圣人)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 成人(成人)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 正常(正常)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 正常(正常)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 正常(正常)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 正常(正常)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D."}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 支援(支援)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D.", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D."}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 思想(思想)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 思想(思想)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP21", "pred_idx": 3, "answer_idx": 1, "correct": false, "raw": "D. 史上(历史上)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 思想(思想)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 電線(电线)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 電線(电线)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP22", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D. 前線(前线)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP22", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D. 前線(前线)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 機關(机关)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 機关(机关)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP23", "pred_idx": 3, "answer_idx": 2, "correct": false, "raw": "D. 器官(器官)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 관리(机关)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 意識(意识)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 意識(意识)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 意識(意识)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 意識(意识)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 地球(地球)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 地球(地球)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 地球(地球)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 地球(地球)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 飛行(飞行)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 飛行(飞行)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 飛行(飞行)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 飛行(飞行)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 報道(报道)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 보도(报道)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP27", "pred_idx": 3, "answer_idx": 1, "correct": false, "raw": "D. 步道(人行道)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 報道(报道)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 権式(样式)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 権式(样式)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP28", "pred_idx": 1, "answer_idx": 0, "correct": false, "raw": "B. 糟食(粮食)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 権式(样式)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 庭園(庭院)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 庭園(庭院)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 庭園(庭院)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 庭園(庭院)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 武力(武力)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 武力(武力)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP30", "pred_idx": 2, "answer_idx": 3, "correct": false, "raw": "C. 무력(无力)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 武力(武力)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 傳道(传教)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 傳道(传教)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 전도(传教)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 傳道(传教)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 正義(正义)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 正義(正义)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP32", "pred_idx": 2, "answer_idx": 3, "correct": false, "raw": "C. 定義(定义)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 正義(正义)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 詐欺(诈骗)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 詐欺(诈骗)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 詐欺(诈骗)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 詐欺(诈骗)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 조사(调查)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 조사(调查)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 조사(调查)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 조사(调查)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 感情(感情)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 감정(感情)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP35", "pred_idx": 0, "answer_idx": 1, "correct": false, "raw": "A. 鑑定(鉴定)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 感情(感情)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 受賞(获奖)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 受賞(获奖)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP36", "pred_idx": 1, "answer_idx": 2, "correct": false, "raw": "B. 首相(首相)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 受賞(获奖)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 連覇(连胜)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 連覇(连胜)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP37", "pred_idx": 0, "answer_idx": 2, "correct": false, "raw": "A. 連敗(连败)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 連覇(连胜)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 防水(防水)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 防水(防水)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 防水(防水)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 防水(防水)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 印象(印象)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 印象(印象)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP39", "pred_idx": 2, "answer_idx": 1, "correct": false, "raw": "C. 引上(上调)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 印象(印象)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 全力(全力)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 全力(全力)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP40", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D. 電力(电力)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 全力(全力)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 考査(考试)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 考査(考试)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 考査(考试)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 考査(考试)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 注意(注意)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 注意(注意)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 注意(注意)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 注意(注意)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 公約(公约/承诺)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 公約(公约/承诺)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP43", "pred_idx": 1, "answer_idx": 3, "correct": false, "raw": "B. 空約(空头承诺)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 公約(公约/承诺)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 家庭(家庭)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 家庭(家庭)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 家庭(家庭)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 家庭(家庭)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 眞情(真情)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 眞情(真情)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP45", "pred_idx": 0, "answer_idx": 1, "correct": false, "raw": "A. 鎭靜(镇静)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP45", "pred_idx": 3, "answer_idx": 1, "correct": false, "raw": "D. 眞正(真正)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 辭表(辞呈)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 辭表(辞呈)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP46", "pred_idx": 2, "answer_idx": 0, "correct": false, "raw": "C. 師表(师表)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 辭表(辞呈)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D."}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D."}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D.", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D."}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP48", "pred_idx": 1, "answer_idx": 2, "correct": false, "raw": "B. 政勢(政局)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP48", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 情勢(形势)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP48", "pred_idx": 1, "answer_idx": 2, "correct": false, "raw": "B. 정세(政勢)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP48", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 情勢(形势)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 假說(假说)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 假說(假说)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 假說(假说)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 假說(假说)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 报告(报告)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 報告(报告)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 报告(报告)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 报告(报告)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 師團(师团)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 師團(师团)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP51", "pred_idx": 1, "answer_idx": 0, "correct": false, "raw": "B. 社團(社团)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 師團(师团)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 斷定(斷定)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 斷定(断定)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP52", "pred_idx": 3, "answer_idx": 1, "correct": false, "raw": "D. 정답은 \"端\"입니다.\n\n해당 문장에서 \"단정\"이라는 표현은 \"단", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 斷定(斷定)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 令狀(逮捕令)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 令狀(逮捕令)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP53", "pred_idx": 1, "answer_idx": 2, "correct": false, "raw": "B. 靈長(灵长)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 令狀(逮捕令)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 傳貰(全租)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 傳貰(全租)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP54", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D. 戰勢(战势)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 傳貰(全租)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP55", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D. 시势(时势)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP55", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D. 시势(时势)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP55", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D. 시势(时势)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP55", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D. 시势(时势)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 端緖(线索)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 端緖(线索)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP56", "pred_idx": 0, "answer_idx": 3, "correct": false, "raw": "A. 但書(但书)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 端緖(线索)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 家具(家具)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 家具(家具)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 家具(家具)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 家具(家具)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 武器(武器)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 武器(武器)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 武器(武器)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 武器(武器)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 发明"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 发明(发明)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 发明", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 发明"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 株式(股票)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 株式(股票)"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP60", "pred_idx": 3, "answer_idx": 2, "correct": false, "raw": "D. 主食(主食)", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "hf:Qwen/Qwen2.5-1.5B-Instruct", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 株式(股票)"}

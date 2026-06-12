@@ -1,0 +1,13 @@
+# secrets — never commit
+.env
+
+# OS / Python junk
+.DS_Store
+__pycache__/
+*.pyc
+
+# HPC job logs (machine-specific provenance, kept locally)
+runs/hpc_logs/
+
+# results (metrics_*.json, representation_*.json, behavioral_*.jsonl, FINDINGS.md)
+# and figures ARE committed — they are the evidence.

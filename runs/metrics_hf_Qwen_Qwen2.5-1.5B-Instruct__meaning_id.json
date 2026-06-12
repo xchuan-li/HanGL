@@ -1,0 +1,31 @@
+{
+  "invalid_rate": {
+    "point": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "disambiguation_acc": {
+    "point": 0.24,
+    "ci95": [
+      0.08,
+      0.44
+    ]
+  },
+  "hanja_gain": {
+    "point": 0.52,
+    "ci95": [
+      0.32,
+      0.72
+    ]
+  },
+  "bracket_placebo_delta": {
+    "point": 0.4,
+    "ci95": [
+      0.2,
+      0.6
+    ]
+  },
+  "_n_items": 25
+}

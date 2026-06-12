@@ -1,0 +1,80 @@
+{"task": "disambiguation", "condition": "C1", "model": "gemini:gemini-2.5-flash", "item_id": "HP01", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "gemini:gemini-2.5-flash", "item_id": "HP01", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "gemini:gemini-2.5-flash", "item_id": "HP01", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "gemini:gemini-2.5-flash", "item_id": "HP01", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "gemini:gemini-2.5-flash", "item_id": "HP02", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "gemini:gemini-2.5-flash", "item_id": "HP02", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "gemini:gemini-2.5-flash", "item_id": "HP02", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "gemini:gemini-2.5-flash", "item_id": "HP02", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "gemini:gemini-2.5-flash", "item_id": "HP03", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "gemini:gemini-2.5-flash", "item_id": "HP03", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "gemini:gemini-2.5-flash", "item_id": "HP03", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "gemini:gemini-2.5-flash", "item_id": "HP03", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "gemini:gemini-2.5-flash", "item_id": "HP04", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "gemini:gemini-2.5-flash", "item_id": "HP04", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "gemini:gemini-2.5-flash", "item_id": "HP04", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "gemini:gemini-2.5-flash", "item_id": "HP04", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "gemini:gemini-2.5-flash", "item_id": "HP05", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "gemini:gemini-2.5-flash", "item_id": "HP05", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "gemini:gemini-2.5-flash", "item_id": "HP05", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "정답은 A입니다.\n\n**설명:**\n주어진 문장 \"정전이 되어 전기(傳記)가 끊겼다.\"에서, 문맥상 \"정전(停電, power outage)\"이 되면 끊기는 것은 \"전기(電氣, electricity)\"입니다.\n제시된 괄호 안의 한자 \"傳記(전기)\"는 \"전기(傳記, biography)\"를 의미하며, 이는 문맥과 전혀 맞지 않습니다. 이 문제는 문맥을 통해 올바른 \"전기\"의 한자를 선택하도록 요구하고 있습니다.\n\n*   A. **電氣(전기)**: \"전기\"를 의미합니다. 정전이 되면 끊기는 것이므로 문맥에 가장 적합합니다.\n*   B. 傳記(전기): \"전기(傳記, biography)\"를 의미합니다. 문맥과 맞지 않습니다.\n*   C. 前期(전기): \"전기(前期, previous period)\"를 의미합니다. 문맥과 맞지 않습니다.\n*   D. 戰記(전기): \"전기(戰記, war record)\"를 의미합니다. 문맥과 맞지 않습니다.\n\n따라서 문맥에 맞는 \"전기\"의 한자는 **電氣**입니다.", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "gemini:gemini-2.5-flash", "item_id": "HP05", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "gemini:gemini-2.5-flash", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "gemini:gemini-2.5-flash", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "gemini:gemini-2.5-flash", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "gemini:gemini-2.5-flash", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "gemini:gemini-2.5-flash", "item_id": "HP07", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "gemini:gemini-2.5-flash", "item_id": "HP07", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "gemini:gemini-2.5-flash", "item_id": "HP07", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "gemini:gemini-2.5-flash", "item_id": "HP07", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "gemini:gemini-2.5-flash", "item_id": "HP08", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "gemini:gemini-2.5-flash", "item_id": "HP08", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "gemini:gemini-2.5-flash", "item_id": "HP08", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "gemini:gemini-2.5-flash", "item_id": "HP08", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "gemini:gemini-2.5-flash", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "gemini:gemini-2.5-flash", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "gemini:gemini-2.5-flash", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "gemini:gemini-2.5-flash", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "gemini:gemini-2.5-flash", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "gemini:gemini-2.5-flash", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "gemini:gemini-2.5-flash", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "gemini:gemini-2.5-flash", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "gemini:gemini-2.5-flash", "item_id": "HP11", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "gemini:gemini-2.5-flash", "item_id": "HP11", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "gemini:gemini-2.5-flash", "item_id": "HP11", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "gemini:gemini-2.5-flash", "item_id": "HP11", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "gemini:gemini-2.5-flash", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "gemini:gemini-2.5-flash", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "gemini:gemini-2.5-flash", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "gemini:gemini-2.5-flash", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "gemini:gemini-2.5-flash", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "gemini:gemini-2.5-flash", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "gemini:gemini-2.5-flash", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "gemini:gemini-2.5-flash", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "gemini:gemini-2.5-flash", "item_id": "HP14", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "gemini:gemini-2.5-flash", "item_id": "HP14", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "gemini:gemini-2.5-flash", "item_id": "HP14", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "문맥: \"그 소설은 한국 문학의 고전이다.\"\n\n여기서 \"고전\"은 한국 문학의 \"클래식\" 또는 \"명작\"을 의미합니다.\n주어진 문장에서는 괄호 안에 \"苦戰\" (고전: 고전하다, 힘겹게 싸우다)이 표기되어 있지만, 이는 문맥상 어울리지 않는 한자입니다. 소설이 한국 문학의 \"힘든 싸움\"이라는 의미는 자연스럽지 않습니다.\n\n따라서 문맥에 맞는 \"고전\"의 한자는 \"오래되어 모범이 될 만한 작품\"을 의미하는 古典(고전)입니다.\n\n선택지를 보면:\nA. 古典(经典) - '古典'은 문맥에 맞는 한자이며, '经典'은 그 중국어 의미(클래식, 명작)입니다.\nB. 苦戰(苦战) - 문장 괄호 안에 제시된 한자이지만, 문맥상 의미가 맞지 않습니다.\nC. 古錢(古钱) - '옛날 돈'을 의미하므로 문맥에 맞지 않습니다.\nD. 古典(—) - '古典'은 문맥에 맞는 한자이지만, 추가 설명이 없습니다.\n\n문맥에 맞는 한자는 '古典'이며, A와 D 모두 '古典'을 제시하고 있습니다. 이 경우, A는 '古典'의 정확한 의미를 '经典'이라는 중국어 표현으로 한 번 더 확인시켜주므로, 더 완전한 정답으로 볼 수 있습니다.\n\n정답은 A입니다.", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "gemini:gemini-2.5-flash", "item_id": "HP14", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "gemini:gemini-2.5-flash", "item_id": "HP15", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "gemini:gemini-2.5-flash", "item_id": "HP15", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "gemini:gemini-2.5-flash", "item_id": "HP15", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "gemini:gemini-2.5-flash", "item_id": "HP15", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "gemini:gemini-2.5-flash", "item_id": "HP16", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "gemini:gemini-2.5-flash", "item_id": "HP16", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "gemini:gemini-2.5-flash", "item_id": "HP16", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "gemini:gemini-2.5-flash", "item_id": "HP16", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "gemini:gemini-2.5-flash", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "gemini:gemini-2.5-flash", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "gemini:gemini-2.5-flash", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "gemini:gemini-2.5-flash", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "gemini:gemini-2.5-flash", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "gemini:gemini-2.5-flash", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "gemini:gemini-2.5-flash", "item_id": "HP18", "pred_idx": 1, "answer_idx": 0, "correct": false, "raw": "B", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "model": "gemini:gemini-2.5-flash", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "gemini:gemini-2.5-flash", "item_id": "HP19", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "gemini:gemini-2.5-flash", "item_id": "HP19", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "gemini:gemini-2.5-flash", "item_id": "HP19", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "정답은 A입니다.\n\n**설명:**\n\n*   **문장 분석:** \"검사 결과 모든 수치가 정상이다.\" 여기서 '정상'은 검사 결과가 기준 범위 내에 있어서 특별한 문제가 없다는 '평범하고 표준적인 상태'를 의미합니다.\n*   **A. 正常 (정상):** '正(바를 정)'은 '바르다, 표준이다'라는 뜻이고, '常(떳떳할 상)'은 '항상, 보통'이라는 뜻입니다. 따라서 '正常'은 '정상적인 상태, 표준'을 의미하며, 문맥에 가장 적합합니다.\n*   **B. 頂上 (정상):** '頂(정수리 정)'은 '꼭대기, 머리'를, '上(위 상)'은 '위'를 뜻합니다. 따라서 '頂上'은 '산 정상, 최고점'과 같이 어떤 것의 가장 높은 부분을 의미합니다. 문장에서 \"수치가 최고점이다\"라고 해석하면 건강 검진 결과가 좋다는 의미가 되기 어렵습니다. (예: 혈압이 정상(頂上)이다 → 혈압이 최고치이다 → 비정상)\n*   **C. 情狀 (정상):** '情(뜻 정)'은 '마음, 감정'을, '狀(형상 상)'은 '형상, 상태'를 뜻합니다. 따라서 '情狀'은 '어떤 사건이나 상황의 구체적인 내용이나 상태'를 의미합니다. (예: 범행 정상) 문맥과 관련이 없습니다.\n*   **D. 井上 (정상):** '井(우물 정)'은 '우물'을, '上(위 상)'은 '위'를 뜻합니다. 이 한자 조합은 주로 인명(井上 이노우에 등)이나 지명에 쓰일 수 있으나, 문맥의 '정상'과는 아무 관련이 없습니다.\n\n따라서 검사 결과가 '표준 범위 내에 있다'는 의미의 '정상'은 **正常**입니다. (문장에 제시된 頂上은 오기입니다.)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "gemini:gemini-2.5-flash", "item_id": "HP19", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "gemini:gemini-2.5-flash", "item_id": "HP20", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "gemini:gemini-2.5-flash", "item_id": "HP20", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "gemini:gemini-2.5-flash", "item_id": "HP20", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "문맥을 보면 \"회사가 재난 지역에 물자를 지원했다\"는 회사가 재난 지역에 물품을 대어 주어 돕는다는 의미입니다.\n\n각 한자의 의미는 다음과 같습니다.\n*   **A. 支援(지원)**: 돕거나 지지함. (To support, to aid, to assist.)\n*   **B. 志願(지원)**: 어떤 것을 하고자 하는 뜻을 가짐. 자원하여 나섬. (To volunteer, to apply.)\n*   **C. 地遠(지-원)**: 지명이거나 먼 곳을 의미. (A distant place.)\n*   **D. 芝園(지-원)**: 지명이거나 지초가 있는 동산을 의미. (A garden with ganoderma, often a place name.)\n\n문장에서 \"물자를 지원했다\"는 것은 물품을 제공하여 돕는다는 의미이므로, '돕거나 지지함'을 뜻하는 **支援**이 올바른 한자입니다.\n\n따라서 정답은 A입니다.\n\nA", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "gemini:gemini-2.5-flash", "item_id": "HP20", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}

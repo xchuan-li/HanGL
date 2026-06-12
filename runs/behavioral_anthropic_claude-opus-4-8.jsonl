@@ -1,0 +1,720 @@
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP01", "pred_idx": 2, "answer_idx": 1, "correct": false, "raw": "C", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP09", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP10", "pred_idx": 1, "answer_idx": 0, "correct": false, "raw": "B", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "정답: D\n\n문장에서 \"경기\"는 두 팀이 맞붙는 운동 시합을 의미하므로 競技(비교할 競, 재주 技)가 정답입니다. \n\n참고로 문장에 표기된 景氣는 경제 상황을 나타내는 단어로 문맥에 맞지 않는 잘못된 표기입니다.", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "문장에서 \"사정\"은 집안의 형편이나 상황을 의미합니다. 이는 事情에 해당합니다.\n\n(문제에 표기된 査定은 오기이며, 문맥상 올바른 한자는 事情입니다.)\n\n정답: **A**", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "정답은 A입니다.\n\n문장의 의미를 살펴보면, \"소방서는 건물의 방화 설비를 점검했다\"에서 '방화 설비'는 불을 막는(예방하는) 설비를 의미합니다. 이는 **防火(불을 막다)**에 해당합니다.\n\n참고로 문장에 표기된 한자 放火(불을 지르다)는 문맥상 적절하지 않으며, 올바른 한자는 防火입니다.\n\n따라서 정답은 **A. 防火**입니다.", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP18", "pred_idx": 2, "answer_idx": 0, "correct": false, "raw": "C", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP18", "pred_idx": 2, "answer_idx": 0, "correct": false, "raw": "문장의 \"성인(聖人)\"이라는 표기를 보면 한자가 명시되어 있습니다. 하지만 문맥상 술집 출입은 성년이 된 사람(成人)과 관련됩니다.\n\n다만 문제에서 괄호 안에 제시된 한자 표기는 聖人(성스러운 사람)입니다.\n\n질문은 \"성인\"이 나타내는 뜻에 맞는 한자를 묻고 있으며, 문장에 (聖人)으로 명시되어 있으므로:\n\n정답: C", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP22", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "정답: D\n\n문장에서 \"정원\"은 집 뒤에 장미가 피어 있는 공간을 의미하므로, 뜰과 동산을 뜻하는 **庭園(庭院)**이 정답입니다.\n\n(문제에 표기된 定員은 '일정한 인원'을 뜻하는 한자로, 문맥과 맞지 않습니다.)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP30", "pred_idx": null, "answer_idx": 3, "correct": false, "raw": "이 문제를 분석해보겠습니다.\n\n문장: \"그 나라는 무력으로 이웃 나라를 위협했다.\"\n\n이 문맥에서 \"무력\"은 군사적인 힘, 즉 폭력적인 힘으로 위협하는 의미입니다.\n\n비록 문제에 한자가 (無力)으로 표기되어 있지만, 문맥상 이웃 나라를 위협하는 \"무력\"은 군사력을 의미하는 **武力**이 의미상 맞습니다.\n\n선택지를 보면:\n- C. 無力 = 힘이 없음\n- D. 武力 = 군사적인 힘, 폭력\n\n\"위협했다\"는 문맥에 맞는 것은 군사력을 의미하는 **武力**입니다.\n\n정답: **D**", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "정답은 C. 受賞(获奖)입니다.\n\n문맥에서 \"노벨 문학상을 수상하는 영예를 안았다\"는 상을 받는다는 의미이므로, '받을 수(受)'와 '상줄 상(賞)'을 쓰는 **受賞**이 올바른 한자입니다. (문장에 표기된 首相은 잘못된 표기입니다.)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "문맥을 살펴보겠습니다.\n\n문장: \"그 팀은 우승을 거듭하며 삼 연패를 달성했다\"\n\n여기서 \"우승을 거듭하며\"와 \"달성했다\"라는 표현으로 보아, 이 \"연패\"는 연속으로 우승했다는 의미입니다.\n\n비록 문장에 표기된 한자가 連敗(연속으로 짐)로 되어 있지만, 문맥상 우승을 거듭한 것이므로 실제 의미는 連覇(연속 우승)입니다.\n\n정답: **C. 連覇(连胜)**", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP40", "pred_idx": null, "answer_idx": 0, "correct": false, "raw": "문맥을 분석해보겠습니다.\n\n\"선수들이 마지막 순간까지 전력을 다해 뛰었다\"는 문장에서 '전력'은 **온 힘, 모든 힘**을 의미합니다.\n\n- A. 全力(全力): 온 힘, 모든 힘 ✓\n- B. 戰力(战力): 전투력, 싸우는 힘\n- C. 前歷(前历): 이전 경력\n- D. 電力(电力): 전기의 힘\n\n문장에 표기된 한자는 電力이지만, 문맥상 '온 힘을 다하다'는 의미이므로 올바른 한자는 全力입니다.\n\n정답: **A**", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP43", "pred_idx": 1, "answer_idx": 3, "correct": false, "raw": "B", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP43", "pred_idx": 1, "answer_idx": 3, "correct": false, "raw": "B", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP43", "pred_idx": 1, "answer_idx": 3, "correct": false, "raw": "B", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP45", "pred_idx": 3, "answer_idx": 1, "correct": false, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "문맥을 보면 \"국회 의장이 회의를 진행했다\"는 내용으로, 회의를 주재하는 사람을 의미합니다.\n\n문장에 표기된 한자(意匠)와 관계없이 실제 문맥상 올바른 한자는 회의를 진행하는 직책을 나타내는 議長입니다.\n\n정답: D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP48", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP48", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP48", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP48", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP48", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP48", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP48", "pred_idx": 1, "answer_idx": 2, "correct": false, "raw": "B", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP48", "pred_idx": 1, "answer_idx": 2, "correct": false, "raw": "B", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP48", "pred_idx": 1, "answer_idx": 2, "correct": false, "raw": "B", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP48", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP48", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP48", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "이 문장에서 \"가설\"은 과학자가 세우고 실험으로 검증하는 대상입니다. 이는 어떤 현상을 설명하기 위해 임시로 세우는 학설을 의미하므로 \"假說\"이 정답입니다.\n\n문장에 표기된 \"架設(架设)\"은 다리나 전선 등을 설치한다는 의미로, 문맥과 맞지 않습니다.\n\n정답: **C**", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP49", "pred_idx": 3, "answer_idx": 2, "correct": false, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "정답은 C입니다.\n\n문맥상 \"구속 영장\"은 법원이 발부하는 명령서를 의미하므로 令狀(영장)이 올바른 한자입니다. 문장에 표기된 靈長은 잘못된 표기입니다.", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "이 문제를 분석해보겠습니다.\n\n문장: \"그는 전세를 얻어 새집으로 이사했다.\"\n\n문맥상 \"전세를 얻어 새집으로 이사했다\"는 것은 집을 빌리는 임대 방식인 **전세(傳貰)**를 의미합니다.\n\n문장에 표기된 한자(戰勢)는 함정이며, 실제 문맥에 맞는 한자는 집을 빌리는 전세입니다.\n\n정답: **A**", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP55", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP55", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP55", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP55", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP55", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP55", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP55", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP55", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP55", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP55", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP55", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP55", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "정답은 C. 株式(股票)입니다.\n\n문장에서 \"투자해 큰 수익을 냈다\"는 내용으로 보아, 여기서 말하는 \"주식\"은 회사의 자본을 구성하는 단위인 **株式(주식)**을 의미합니다.\n\n참고로 문장에 표기된 한자 主食(주식, 주된 음식)은 문맥상 맞지 않는 잘못된 표기이며, 올바른 한자는 **株式**입니다.", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "anthropic:claude-opus-4-8", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "anthropic:claude-opus-4-8", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "anthropic:claude-opus-4-8", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}

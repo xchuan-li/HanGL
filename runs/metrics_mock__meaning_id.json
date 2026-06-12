@@ -1,0 +1,24 @@
+{
+  "disambiguation_acc": {
+    "point": 0.3867,
+    "ci95": [
+      0.2267,
+      0.5467
+    ]
+  },
+  "hanja_gain": {
+    "point": -0.08,
+    "ci95": [
+      -0.1867,
+      0.0133
+    ]
+  },
+  "bracket_placebo_delta": {
+    "point": 0.0267,
+    "ci95": [
+      -0.0933,
+      0.16
+    ]
+  },
+  "_n_items": 25
+}

@@ -1,0 +1,20 @@
+{
+  "homophone_disambiguation_acc": 1.0,
+  "hanja_gain": 0.0,
+  "wrong_hanja_cost": 0.050000000000000044,
+  "bracket_placebo_delta": 0.0,
+  "context_override_rate": 0.95,
+  "bracket_follow_rate": 0.05,
+  "acc_by_condition": {
+    "C1": 1.0,
+    "C2": 1.0,
+    "C3": 0.95,
+    "C4": 1.0
+  },
+  "n_by_condition": {
+    "C1": 20,
+    "C2": 20,
+    "C3": 20,
+    "C4": 20
+  }
+}

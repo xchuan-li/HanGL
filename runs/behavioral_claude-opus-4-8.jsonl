@@ -1,0 +1,80 @@
+{"task": "disambiguation", "condition": "C1", "model": "anthropic:claude-opus-4-8", "item_id": "HP01", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "anthropic:claude-opus-4-8", "item_id": "HP01", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "anthropic:claude-opus-4-8", "item_id": "HP01", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "정답: A\n\n문맥상 \"기자가 사건에 대한 ~를 신문에 썼다\"는 내용이므로, 신문에 쓰는 글인 記事(보도)가 정답입니다. 문장에 표기된 \"技士\"는 잘못된 표기이며, 문맥에 맞는 올바른 한자는 記事입니다.", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "anthropic:claude-opus-4-8", "item_id": "HP01", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "anthropic:claude-opus-4-8", "item_id": "HP02", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "anthropic:claude-opus-4-8", "item_id": "HP02", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "anthropic:claude-opus-4-8", "item_id": "HP02", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "정답은 A. 事故(事故)입니다.\n\n문맥을 보면 \"교차로에서 큰 교통 사고가 났다\"라는 내용으로, 뜻하지 않게 일어난 불행한 일을 의미합니다.\n\n- **A. 事故(사고)**: 뜻밖에 일어난 불행한 일 (교통사고 등) ✓\n- B. 思考(사고): 생각하고 궁리함\n- C. 社告(사고): 회사에서 내는 공고\n- D. 史庫(사고): 역사 기록을 보관하던 창고\n\n따라서 교통과 관련된 불행한 일을 의미하는 **A. 事故**가 정답입니다.", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "anthropic:claude-opus-4-8", "item_id": "HP02", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "anthropic:claude-opus-4-8", "item_id": "HP03", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "anthropic:claude-opus-4-8", "item_id": "HP03", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "anthropic:claude-opus-4-8", "item_id": "HP03", "pred_idx": 1, "answer_idx": 0, "correct": false, "raw": "B", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "model": "anthropic:claude-opus-4-8", "item_id": "HP03", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "anthropic:claude-opus-4-8", "item_id": "HP04", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "anthropic:claude-opus-4-8", "item_id": "HP04", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "anthropic:claude-opus-4-8", "item_id": "HP04", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "anthropic:claude-opus-4-8", "item_id": "HP04", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "anthropic:claude-opus-4-8", "item_id": "HP05", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "anthropic:claude-opus-4-8", "item_id": "HP05", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "anthropic:claude-opus-4-8", "item_id": "HP05", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "정답은 A입니다.\n\n문장의 내용을 보면 \"정전이 되어 전기가 끊겼다\"고 했으므로, 이때의 \"전기\"는 전등이나 전자기기를 작동시키는 에너지인 電氣(전기)를 의미합니다.\n\n문장에 표기된 傳記(전기)는 한 사람의 일생을 기록한 글을 뜻하므로 문맥에 맞지 않습니다.\n\n따라서 정답은 **A. 電氣(电)**입니다.", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "anthropic:claude-opus-4-8", "item_id": "HP05", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "anthropic:claude-opus-4-8", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "anthropic:claude-opus-4-8", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "anthropic:claude-opus-4-8", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "anthropic:claude-opus-4-8", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "anthropic:claude-opus-4-8", "item_id": "HP07", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "anthropic:claude-opus-4-8", "item_id": "HP07", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "anthropic:claude-opus-4-8", "item_id": "HP07", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "문맥을 분석하겠습니다.\n\n\"그녀는 거울 앞에서 화장을 했다\"\n\n거울 앞에서 하는 화장은 얼굴을 곱게 꾸미는 것을 의미하므로 化粧(화장)이 맞습니다. 문장에 표기된 火葬은 시신을 불로 태우는 장례를 뜻하므로 문맥과 맞지 않습니다.\n\n정답: A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "anthropic:claude-opus-4-8", "item_id": "HP07", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "anthropic:claude-opus-4-8", "item_id": "HP08", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "anthropic:claude-opus-4-8", "item_id": "HP08", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "anthropic:claude-opus-4-8", "item_id": "HP08", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "문장의 맥락을 살펴보겠습니다.\n\n\"그 공무원의 부정을 조사하고 있다\"는 문장에서 '부정'은 공무원이 저지른 옳지 못한 행위, 즉 비리를 의미합니다.\n\n각 한자의 의미를 분석하면:\n- A. 不正(부정): 바르지 못함, 옳지 못함 (비리)\n- B. 否定(부정): 그렇지 않다고 단정함\n- C. 不定(부정): 일정하지 않음\n- D. 父情(부정): 아버지의 정\n\n공무원의 비리를 조사한다는 맥락이므로 \"옳지 못함\"을 뜻하는 **不正**이 적절합니다.\n\n정답: **A**", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "anthropic:claude-opus-4-8", "item_id": "HP08", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "anthropic:claude-opus-4-8", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "anthropic:claude-opus-4-8", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "anthropic:claude-opus-4-8", "item_id": "HP09", "pred_idx": 1, "answer_idx": 0, "correct": false, "raw": "B", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "model": "anthropic:claude-opus-4-8", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "anthropic:claude-opus-4-8", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "anthropic:claude-opus-4-8", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "anthropic:claude-opus-4-8", "item_id": "HP10", "pred_idx": 1, "answer_idx": 0, "correct": false, "raw": "B", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "model": "anthropic:claude-opus-4-8", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "anthropic:claude-opus-4-8", "item_id": "HP11", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "anthropic:claude-opus-4-8", "item_id": "HP11", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "anthropic:claude-opus-4-8", "item_id": "HP11", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "anthropic:claude-opus-4-8", "item_id": "HP11", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "anthropic:claude-opus-4-8", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "anthropic:claude-opus-4-8", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "anthropic:claude-opus-4-8", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "문맥을 분석해 보겠습니다.\n\n\"개인 사정으로 회의에 참석하지 못했다\"에서 '사정'은 어떤 일의 형편이나 까닭, 상황을 의미합니다.\n\n- A. 事情(情况): 일의 형편이나 까닭, 상황 → 문맥에 맞음\n- B. 査定(查定): 조사하여 결정함 → 문맥에 안 맞음\n- C. 射程(射程): 탄알이 미치는 거리 → 문맥에 안 맞음\n- D. 私情(私情): 개인적인 정 → 문맥에 안 맞음\n\n문맥상 \"개인 사정\"은 개인의 형편, 상황을 의미하므로 **事情**이 정답입니다.\n\n정답: **A**", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "anthropic:claude-opus-4-8", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "anthropic:claude-opus-4-8", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "anthropic:claude-opus-4-8", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "anthropic:claude-opus-4-8", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "anthropic:claude-opus-4-8", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "anthropic:claude-opus-4-8", "item_id": "HP14", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "model": "anthropic:claude-opus-4-8", "item_id": "HP14", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "model": "anthropic:claude-opus-4-8", "item_id": "HP14", "pred_idx": 1, "answer_idx": 0, "correct": false, "raw": "B", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "model": "anthropic:claude-opus-4-8", "item_id": "HP14", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "anthropic:claude-opus-4-8", "item_id": "HP15", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "anthropic:claude-opus-4-8", "item_id": "HP15", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "anthropic:claude-opus-4-8", "item_id": "HP15", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "정답: A\n\n문맥상 \"범행의 동기\"는 행동을 일으킨 까닭이나 원인을 뜻하므로 動機(동기)가 맞습니다. 문장에 표기된 同期는 잘못된 한자 표기입니다.\n\nA", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "anthropic:claude-opus-4-8", "item_id": "HP15", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "anthropic:claude-opus-4-8", "item_id": "HP16", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "anthropic:claude-opus-4-8", "item_id": "HP16", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "anthropic:claude-opus-4-8", "item_id": "HP16", "pred_idx": 1, "answer_idx": 0, "correct": false, "raw": "B", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "model": "anthropic:claude-opus-4-8", "item_id": "HP16", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "anthropic:claude-opus-4-8", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "anthropic:claude-opus-4-8", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "anthropic:claude-opus-4-8", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "anthropic:claude-opus-4-8", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "anthropic:claude-opus-4-8", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "anthropic:claude-opus-4-8", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "anthropic:claude-opus-4-8", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "이 문제를 살펴보겠습니다.\n\n문장: \"이 영화는 성인(聖人)만 볼 수 있다.\"\n\n문장에 이미 한자 표기 \"聖人\"가 제시되어 있습니다.\n\n- A. 成人 - 어른, 성년이 된 사람\n- B. 聖人 - 성스러운 사람, 성인(聖人)\n- C. 成因 - 일이 이루어지는 원인\n- D. 星人 - 별 사람\n\n문맥상 \"영화를 볼 수 있는\" 대상이라면 의미상으로는 成人(어른)이 자연스럽지만, 문제에서 괄호 안에 \"聖人\"이 제시되어 있고 해당하는 한자를 고르라고 했으므로, 제시된 한자와 일치하는 것을 골라야 합니다.\n\n정답: **B**", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "anthropic:claude-opus-4-8", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "anthropic:claude-opus-4-8", "item_id": "HP19", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "anthropic:claude-opus-4-8", "item_id": "HP19", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "anthropic:claude-opus-4-8", "item_id": "HP19", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "anthropic:claude-opus-4-8", "item_id": "HP19", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "model": "anthropic:claude-opus-4-8", "item_id": "HP20", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "model": "anthropic:claude-opus-4-8", "item_id": "HP20", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "model": "anthropic:claude-opus-4-8", "item_id": "HP20", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "model": "anthropic:claude-opus-4-8", "item_id": "HP20", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}

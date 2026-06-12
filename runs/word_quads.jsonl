@@ -1,0 +1,60 @@
+{"item_id": "SK01", "category": "sino_korean", "hangul": "학교", "hanja": "學校", "chinese": "学校", "english": "school", "korean_sentence": "학교에서 사회 문제를 토론했다.", "chinese_sentence": "在学校讨论了社会问题。"}
+{"item_id": "SK02", "category": "sino_korean", "hangul": "사회", "hanja": "社會", "chinese": "社会", "english": "society", "korean_sentence": "그는 사회 변화에 관심이 많다.", "chinese_sentence": "他对社会变化很感兴趣。"}
+{"item_id": "SK03", "category": "sino_korean", "hangul": "경제", "hanja": "經濟", "chinese": "经济", "english": "economy", "korean_sentence": "올해 경제 상황이 어렵다.", "chinese_sentence": "今年经济状况很困难。"}
+{"item_id": "SK04", "category": "sino_korean", "hangul": "문제", "hanja": "問題", "chinese": "问题", "english": "problem", "korean_sentence": "이 문제는 풀기 어렵다.", "chinese_sentence": "这个问题很难解决。"}
+{"item_id": "SK05", "category": "sino_korean", "hangul": "연구", "hanja": "硏究", "chinese": "研究", "english": "research", "korean_sentence": "그녀는 언어학 연구를 한다.", "chinese_sentence": "她从事语言学研究。"}
+{"item_id": "SK06", "category": "sino_korean", "hangul": "문화", "hanja": "文化", "chinese": "文化", "english": "culture", "korean_sentence": "한국 문화에 대해 배웠다.", "chinese_sentence": "我们学习了韩国文化。"}
+{"item_id": "SK07", "category": "sino_korean", "hangul": "역사", "hanja": "歷史", "chinese": "历史", "english": "history", "korean_sentence": "우리는 역사 수업을 들었다.", "chinese_sentence": "我们上了历史课。"}
+{"item_id": "SK08", "category": "sino_korean", "hangul": "정치", "hanja": "政治", "chinese": "政治", "english": "politics", "korean_sentence": "정치 뉴스를 매일 본다.", "chinese_sentence": "我每天看政治新闻。"}
+{"item_id": "SK09", "category": "sino_korean", "hangul": "교육", "hanja": "敎育", "chinese": "教育", "english": "education", "korean_sentence": "교육 제도를 개혁해야 한다.", "chinese_sentence": "必须改革教育制度。"}
+{"item_id": "SK10", "category": "sino_korean", "hangul": "시간", "hanja": "時間", "chinese": "时间", "english": "time", "korean_sentence": "시간이 너무 빨리 간다.", "chinese_sentence": "时间过得太快了。"}
+{"item_id": "SK11", "category": "sino_korean", "hangul": "세계", "hanja": "世界", "chinese": "世界", "english": "world", "korean_sentence": "세계 여러 나라를 여행했다.", "chinese_sentence": "我游历了世界上很多国家。"}
+{"item_id": "SK12", "category": "sino_korean", "hangul": "국가", "hanja": "國家", "chinese": "国家", "english": "nation", "korean_sentence": "국가 경제가 성장했다.", "chinese_sentence": "国家经济增长了。"}
+{"item_id": "SK13", "category": "sino_korean", "hangul": "기업", "hanja": "企業", "chinese": "企业", "english": "enterprise", "korean_sentence": "그 기업은 해외로 진출했다.", "chinese_sentence": "那家企业进军了海外。"}
+{"item_id": "SK14", "category": "sino_korean", "hangul": "환경", "hanja": "環境", "chinese": "环境", "english": "environment", "korean_sentence": "환경 보호가 중요하다.", "chinese_sentence": "环境保护很重要。"}
+{"item_id": "SK15", "category": "sino_korean", "hangul": "정보", "hanja": "情報", "chinese": "信息", "english": "information", "korean_sentence": "인터넷에서 정보를 찾았다.", "chinese_sentence": "我在网上查找了信息。"}
+{"item_id": "SK16", "category": "sino_korean", "hangul": "가족", "hanja": "家族", "chinese": "家庭", "english": "family", "korean_sentence": "가족과 저녁을 먹었다.", "chinese_sentence": "家庭对他来说很重要。"}
+{"item_id": "SK17", "category": "sino_korean", "hangul": "음악", "hanja": "音樂", "chinese": "音乐", "english": "music", "korean_sentence": "그는 음악을 전공한다.", "chinese_sentence": "他主修音乐。"}
+{"item_id": "SK18", "category": "sino_korean", "hangul": "병원", "hanja": "病院", "chinese": "医院", "english": "hospital", "korean_sentence": "아파서 병원에 갔다.", "chinese_sentence": "我生病了去医院。"}
+{"item_id": "SK19", "category": "sino_korean", "hangul": "도시", "hanja": "都市", "chinese": "城市", "english": "city", "korean_sentence": "대도시는 인구가 많다.", "chinese_sentence": "大城市人口很多。"}
+{"item_id": "SK20", "category": "sino_korean", "hangul": "신문", "hanja": "新聞", "chinese": "报纸", "english": "newspaper", "korean_sentence": "아침마다 신문을 읽는다.", "chinese_sentence": "我每天早上读报纸。"}
+{"item_id": "NK01", "category": "native_korean", "hangul": "사람", "hanja": null, "chinese": "人", "english": "person", "korean_sentence": "좋은 사람을 만났다.", "chinese_sentence": "我遇到了一个好人。"}
+{"item_id": "NK02", "category": "native_korean", "hangul": "밥", "hanja": null, "chinese": "饭", "english": "rice/meal", "korean_sentence": "같이 밥을 먹자.", "chinese_sentence": "我们一起吃饭吧。"}
+{"item_id": "NK03", "category": "native_korean", "hangul": "집", "hanja": null, "chinese": "房子", "english": "house", "korean_sentence": "집에 일찍 갔다.", "chinese_sentence": "这是我的房子。"}
+{"item_id": "NK04", "category": "native_korean", "hangul": "물", "hanja": null, "chinese": "水", "english": "water", "korean_sentence": "물을 한 잔 마셨다.", "chinese_sentence": "我喝了一杯水。"}
+{"item_id": "NK05", "category": "native_korean", "hangul": "길", "hanja": null, "chinese": "路", "english": "road", "korean_sentence": "길을 잃어버렸다.", "chinese_sentence": "我在路上慢慢走。"}
+{"item_id": "NK06", "category": "native_korean", "hangul": "마음", "hanja": null, "chinese": "心", "english": "mind/heart", "korean_sentence": "마음이 편하다.", "chinese_sentence": "我心里很平静。"}
+{"item_id": "NK07", "category": "native_korean", "hangul": "손", "hanja": null, "chinese": "手", "english": "hand", "korean_sentence": "손을 깨끗이 씻었다.", "chinese_sentence": "我把手洗干净了。"}
+{"item_id": "NK08", "category": "native_korean", "hangul": "발", "hanja": null, "chinese": "脚", "english": "foot", "korean_sentence": "발이 아프다.", "chinese_sentence": "我的脚很疼。"}
+{"item_id": "NK09", "category": "native_korean", "hangul": "눈", "hanja": null, "chinese": "眼睛", "english": "eye", "korean_sentence": "눈이 크고 예쁘다.", "chinese_sentence": "她的眼睛又大又漂亮。"}
+{"item_id": "NK10", "category": "native_korean", "hangul": "하늘", "hanja": null, "chinese": "天空", "english": "sky", "korean_sentence": "하늘이 맑다.", "chinese_sentence": "今天天空很晴朗。"}
+{"item_id": "NK11", "category": "native_korean", "hangul": "바다", "hanja": null, "chinese": "海", "english": "sea", "korean_sentence": "여름에 바다에 갔다.", "chinese_sentence": "夏天我去了海边。"}
+{"item_id": "NK12", "category": "native_korean", "hangul": "나무", "hanja": null, "chinese": "树", "english": "tree", "korean_sentence": "마당에 나무를 심었다.", "chinese_sentence": "院子里种了树。"}
+{"item_id": "NK13", "category": "native_korean", "hangul": "꽃", "hanja": null, "chinese": "花", "english": "flower", "korean_sentence": "꽃이 활짝 피었다.", "chinese_sentence": "花全开了。"}
+{"item_id": "NK14", "category": "native_korean", "hangul": "새", "hanja": null, "chinese": "鸟", "english": "bird", "korean_sentence": "새가 노래한다.", "chinese_sentence": "鸟在树上唱歌。"}
+{"item_id": "NK15", "category": "native_korean", "hangul": "별", "hanja": null, "chinese": "星星", "english": "star", "korean_sentence": "밤하늘에 별이 많다.", "chinese_sentence": "夜空中有很多星星。"}
+{"item_id": "NK16", "category": "native_korean", "hangul": "돌", "hanja": null, "chinese": "石头", "english": "stone", "korean_sentence": "길에 돌이 있다.", "chinese_sentence": "路上有一块石头。"}
+{"item_id": "NK17", "category": "native_korean", "hangul": "불", "hanja": null, "chinese": "火", "english": "fire", "korean_sentence": "불을 껐다.", "chinese_sentence": "他把火关了。"}
+{"item_id": "NK18", "category": "native_korean", "hangul": "바람", "hanja": null, "chinese": "风", "english": "wind", "korean_sentence": "바람이 시원하다.", "chinese_sentence": "风很凉爽。"}
+{"item_id": "NK19", "category": "native_korean", "hangul": "아이", "hanja": null, "chinese": "孩子", "english": "child", "korean_sentence": "아이가 웃는다.", "chinese_sentence": "孩子在开心地笑。"}
+{"item_id": "NK20", "category": "native_korean", "hangul": "어머니", "hanja": null, "chinese": "母亲", "english": "mother", "korean_sentence": "어머니께 전화했다.", "chinese_sentence": "我给母亲打了电话。"}
+{"item_id": "LW01", "category": "loanword", "hangul": "컴퓨터", "hanja": null, "chinese": "电脑", "english": "computer", "korean_sentence": "컴퓨터로 일을 한다.", "chinese_sentence": null}
+{"item_id": "LW02", "category": "loanword", "hangul": "인터넷", "hanja": null, "chinese": "互联网", "english": "internet", "korean_sentence": "인터넷이 느리다.", "chinese_sentence": null}
+{"item_id": "LW03", "category": "loanword", "hangul": "버스", "hanja": null, "chinese": "公交车", "english": "bus", "korean_sentence": "버스를 타고 학교에 간다.", "chinese_sentence": null}
+{"item_id": "LW04", "category": "loanword", "hangul": "카메라", "hanja": null, "chinese": "相机", "english": "camera", "korean_sentence": "카메라로 사진을 찍었다.", "chinese_sentence": null}
+{"item_id": "LW05", "category": "loanword", "hangul": "텔레비전", "hanja": null, "chinese": "电视", "english": "television", "korean_sentence": "텔레비전을 봤다.", "chinese_sentence": null}
+{"item_id": "LW06", "category": "loanword", "hangul": "라디오", "hanja": null, "chinese": "收音机", "english": "radio", "korean_sentence": "라디오를 들었다.", "chinese_sentence": null}
+{"item_id": "LW07", "category": "loanword", "hangul": "커피", "hanja": null, "chinese": "咖啡", "english": "coffee", "korean_sentence": "아침에 커피를 마신다.", "chinese_sentence": null}
+{"item_id": "LW08", "category": "loanword", "hangul": "피아노", "hanja": null, "chinese": "钢琴", "english": "piano", "korean_sentence": "피아노를 친다.", "chinese_sentence": null}
+{"item_id": "LW09", "category": "loanword", "hangul": "택시", "hanja": null, "chinese": "出租车", "english": "taxi", "korean_sentence": "택시를 불렀다.", "chinese_sentence": null}
+{"item_id": "LW10", "category": "loanword", "hangul": "호텔", "hanja": null, "chinese": "酒店", "english": "hotel", "korean_sentence": "호텔에서 묵었다.", "chinese_sentence": null}
+{"item_id": "LW11", "category": "loanword", "hangul": "초콜릿", "hanja": null, "chinese": "巧克力", "english": "chocolate", "korean_sentence": "초콜릿을 좋아한다.", "chinese_sentence": null}
+{"item_id": "LW12", "category": "loanword", "hangul": "아이스크림", "hanja": null, "chinese": "冰淇淋", "english": "ice cream", "korean_sentence": "아이스크림을 먹었다.", "chinese_sentence": null}
+{"item_id": "LW13", "category": "loanword", "hangul": "엘리베이터", "hanja": null, "chinese": "电梯", "english": "elevator", "korean_sentence": "엘리베이터가 고장났다.", "chinese_sentence": null}
+{"item_id": "LW14", "category": "loanword", "hangul": "스마트폰", "hanja": null, "chinese": "智能手机", "english": "smartphone", "korean_sentence": "스마트폰을 새로 샀다.", "chinese_sentence": null}
+{"item_id": "LW15", "category": "loanword", "hangul": "노트북", "hanja": null, "chinese": "笔记本电脑", "english": "laptop", "korean_sentence": "노트북이 가볍다.", "chinese_sentence": null}
+{"item_id": "LW16", "category": "loanword", "hangul": "프로그램", "hanja": null, "chinese": "程序", "english": "program", "korean_sentence": "새 프로그램을 설치했다.", "chinese_sentence": null}
+{"item_id": "LW17", "category": "loanword", "hangul": "카드", "hanja": null, "chinese": "卡", "english": "card", "korean_sentence": "카드로 결제했다.", "chinese_sentence": null}
+{"item_id": "LW18", "category": "loanword", "hangul": "게임", "hanja": null, "chinese": "游戏", "english": "game", "korean_sentence": "친구와 게임을 했다.", "chinese_sentence": null}
+{"item_id": "LW19", "category": "loanword", "hangul": "스포츠", "hanja": null, "chinese": "运动", "english": "sports", "korean_sentence": "스포츠를 즐긴다.", "chinese_sentence": null}
+{"item_id": "LW20", "category": "loanword", "hangul": "메뉴", "hanja": null, "chinese": "菜单", "english": "menu", "korean_sentence": "메뉴를 골랐다.", "chinese_sentence": null}

@@ -1,0 +1,45 @@
+{
+  "homophone_disambiguation_acc": {
+    "point": 0.8056,
+    "ci95": [
+      0.7444,
+      0.8667
+    ]
+  },
+  "hanja_gain": {
+    "point": 0.1944,
+    "ci95": [
+      0.1333,
+      0.2556
+    ]
+  },
+  "wrong_hanja_cost": {
+    "point": 0.8056,
+    "ci95": [
+      0.7444,
+      0.8667
+    ]
+  },
+  "bracket_placebo_delta": {
+    "point": 0.1889,
+    "ci95": [
+      0.1333,
+      0.25
+    ]
+  },
+  "context_override_rate": {
+    "point": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "bracket_follow_rate": {
+    "point": 1.0,
+    "ci95": [
+      1.0,
+      1.0
+    ]
+  },
+  "_n_items": 60
+}

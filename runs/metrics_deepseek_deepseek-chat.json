@@ -1,0 +1,52 @@
+{
+  "invalid_rate": {
+    "point": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "disambiguation_acc": {
+    "point": 0.9944,
+    "ci95": [
+      0.9833,
+      1.0
+    ]
+  },
+  "hanja_gain": {
+    "point": 0.0,
+    "ci95": [
+      -0.0167,
+      0.0167
+    ]
+  },
+  "wrong_hanja_cost": {
+    "point": 0.2056,
+    "ci95": [
+      0.1222,
+      0.3
+    ]
+  },
+  "bracket_placebo_delta": {
+    "point": 0.0167,
+    "ci95": [
+      0.0,
+      0.0389
+    ]
+  },
+  "context_override_rate": {
+    "point": 0.7889,
+    "ci95": [
+      0.6944,
+      0.8778
+    ]
+  },
+  "bracket_follow_rate": {
+    "point": 0.2,
+    "ci95": [
+      0.1167,
+      0.2944
+    ]
+  },
+  "_n_items": 60
+}

@@ -1,0 +1,720 @@
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP01", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP02", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP03", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP04", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP05", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 市場(市场)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP06", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "정답은 D입니다.  \n\"화장\"이 '얼굴을 꾸미는 것'을 의미하므로 한자로는 化粧(化妆)이 맞습니다."}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP07", "pred_idx": 1, "answer_idx": 3, "correct": false, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP07", "pred_idx": 1, "answer_idx": 3, "correct": false, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP07", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP07", "pred_idx": 1, "answer_idx": 3, "correct": false, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP08", "pred_idx": 1, "answer_idx": 2, "correct": false, "raw": "B", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP08", "pred_idx": 1, "answer_idx": 2, "correct": false, "raw": "B", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP08", "pred_idx": 1, "answer_idx": 2, "correct": false, "raw": "B", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP08", "pred_idx": 1, "answer_idx": 2, "correct": false, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP08", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP09", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP10", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP11", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP12", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 防火(防火)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP13", "pred_idx": 2, "answer_idx": 0, "correct": false, "raw": "C", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP13", "pred_idx": 2, "answer_idx": 0, "correct": false, "raw": "C", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP13", "pred_idx": 2, "answer_idx": 0, "correct": false, "raw": "C", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP13", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP14", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 動機(动机)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP15", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP16", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP17", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP18", "pred_idx": 2, "answer_idx": 0, "correct": false, "raw": "C", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP18", "pred_idx": 2, "answer_idx": 0, "correct": false, "raw": "C", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP18", "pred_idx": 2, "answer_idx": 0, "correct": false, "raw": "C", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP18", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 正常(正常)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP19", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP20", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP21", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 電線(电线)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP22", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP22", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP22", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP22", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP23", "pred_idx": 3, "answer_idx": 2, "correct": false, "raw": "D", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP23", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP24", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B. 地球(地球)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP25", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP26", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP27", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 樣式(样式)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP28", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP29", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP30", "pred_idx": 2, "answer_idx": 3, "correct": false, "raw": "C", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP30", "pred_idx": 2, "answer_idx": 3, "correct": false, "raw": "C", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP30", "pred_idx": 2, "answer_idx": 3, "correct": false, "raw": "C", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP30", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP31", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP32", "pred_idx": 2, "answer_idx": 3, "correct": false, "raw": "C", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP32", "pred_idx": 2, "answer_idx": 3, "correct": false, "raw": "C", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP32", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP33", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP34", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP35", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 受賞(获奖)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP36", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP37", "pred_idx": 0, "answer_idx": 2, "correct": false, "raw": "A", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP37", "pred_idx": 0, "answer_idx": 2, "correct": false, "raw": "A", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP37", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "방수(防水)는 '물을 막다'는 뜻으로, \"이 시계는 방수가 되어 물속에서도 쓸 수 있다.\"라는 문장에 적합합니다.\n\n정답: D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP38", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 防水(防水)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP39", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP40", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 全力(全力)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP41", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP42", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP43", "pred_idx": 1, "answer_idx": 3, "correct": false, "raw": "B", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP43", "pred_idx": 1, "answer_idx": 3, "correct": false, "raw": "B", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP43", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP44", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP45", "pred_idx": 0, "answer_idx": 1, "correct": false, "raw": "A", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP45", "pred_idx": 0, "answer_idx": 1, "correct": false, "raw": "A", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP45", "pred_idx": 0, "answer_idx": 1, "correct": false, "raw": "A", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP45", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 辭表(辞呈)"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP46", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP47", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP48", "pred_idx": 1, "answer_idx": 2, "correct": false, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP48", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP48", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP48", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP48", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP48", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP48", "pred_idx": 1, "answer_idx": 2, "correct": false, "raw": "B", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP48", "pred_idx": 1, "answer_idx": 2, "correct": false, "raw": "B", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP48", "pred_idx": 1, "answer_idx": 2, "correct": false, "raw": "B", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP48", "pred_idx": 1, "answer_idx": 2, "correct": false, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP48", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP48", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP49", "pred_idx": 3, "answer_idx": 2, "correct": false, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 假說(假说)", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP49", "pred_idx": 3, "answer_idx": 2, "correct": false, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP49", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP50", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP51", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP52", "pred_idx": 1, "answer_idx": 1, "correct": true, "raw": "B"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 令狀"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C. 令狀(逮捕令)"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP53", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP54", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP54", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP54", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP55", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP55", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP55", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP55", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP55", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP55", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP55", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP55", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP55", "pred_idx": 3, "answer_idx": 0, "correct": false, "raw": "D", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP55", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP55", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP55", "pred_idx": 0, "answer_idx": 0, "correct": true, "raw": "A. 市勢(行情)"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "단서(但書)는 '단, 그러나'의 의미를 가진 한자어로, 조건이나 예외를 나타내는 말입니다.  \n\n문장에서 \"결정적 단서\"는 사건을 해결할 실마리라는 뜻으로 쓰였습니다.  \n\n정답은 **D. 端緖(线索)**입니다.  \n\nD", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP56", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP57", "pred_idx": 2, "answer_idx": 3, "correct": false, "raw": "C", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP57", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D. 武器(武器)"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP58", "pred_idx": 2, "answer_idx": 3, "correct": false, "raw": "C", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP58", "pred_idx": 3, "answer_idx": 3, "correct": true, "raw": "D"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP59", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C1", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C2", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C3", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C", "followed_bracket": false}
+{"task": "disambiguation", "condition": "C3", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP60", "pred_idx": 3, "answer_idx": 2, "correct": false, "raw": "D", "followed_bracket": true}
+{"task": "disambiguation", "condition": "C4", "variant": 0, "model": "deepseek:deepseek-chat", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 1, "model": "deepseek:deepseek-chat", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
+{"task": "disambiguation", "condition": "C4", "variant": 2, "model": "deepseek:deepseek-chat", "item_id": "HP60", "pred_idx": 2, "answer_idx": 2, "correct": true, "raw": "C"}
